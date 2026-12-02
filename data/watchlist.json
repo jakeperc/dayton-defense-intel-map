@@ -1,0 +1,192 @@
+{
+  "$comment": "Verify-it-yourself queue. status: verified | partial | open. targets are organization ids whose grade flips to D when an item is marked verified in the page (session-only). correction: true marks an item whose finding corrected something this product had published; the page counts these.",
+  "items": [
+    {
+      "id": "vq-figures",
+      "title": "Headline and card figures, rechecked against current sources",
+      "tag": "WHOLE MAP · DEC 2026 SOURCE PASS · CORRECTIONS",
+      "status": "verified",
+      "correction": true,
+      "query": "Every figure on the page and in data/ opened at its source on 2026-12-02; each card now links the pages used, with the date checked.",
+      "note": "A December 2026 pass gave every card linked, dated sources. Figures that a current source contradicts were corrected; figures no current source supports were removed rather than kept unsourced.",
+      "finding": "CORRECTED: (1) \"$19.4B of activity, 103,200 jobs\" is a JobsOhio study released 5 Oct 2021 covering western Ohio, not a Dayton Development Coalition study. (2) \"WPAFB ~$16B a year\" is a 2019 Dayton Development Coalition figure ($16.68B) for three installations together (Wright-Patterson, Springfield-Beckley and the Dayton VA), not the base alone; it is no longer shown. (3) AFRL's workforce is about 11,500 per its fact sheet (current as of Oct 2021), not 12,000+. (4) Riverside Research has supported NASIC since 2009 per its own releases, not \"20+ years\". (5) SNC's Dayton footprint is four hangars, about 400 employees and $100M invested (Sept 2026), not 7 facilities, $220M and 706; SNC is private and publishes no revenue. (6) Woolpert has 3,000+ employees, not ~2,500. (7) DaytonDefense's address is in Dayton, care of the Dayton Development Coalition, not Beavercreek. (8) The DARPA–Inca Digital SBIR Phase II was announced in Sep 2022; its award record (W912CG22C0004) starts 3 Jan 2022, and the page now gives both. (9) NASIC's largest analytic-support vehicle, NOVASTAR (2022, $4.797B ceiling), was missing from the map; it and its five awardees are now shown. REMOVED, no current source found: NASIC's ~4,100 personnel and >$507M budget (not on the current fact sheet); the AFRL Information Directorate's \"700+ civilian scientists and engineers\"; NASIC's Haynes Hall figures; a \"2009 analysis\" that local districts won ~2% of $21.3B; Blue Ash ANGS \"since 1953\" and \"~$20M a year\" (found only on Wikipedia).",
+      "targets": []
+    },
+    {
+      "id": "vq-wbi",
+      "title": "Wright Brothers Institute status",
+      "tag": "MAP REF N-02 · CORRECTION",
+      "status": "verified",
+      "correction": true,
+      "query": "WYSO (27 Oct 2025) and WHIO (24 Oct 2025) reporting; wbi.org (no longer serving pages).",
+      "note": "The map presented WBI as AFRL's active small-business hub downtown.",
+      "finding": "RESOLVED, WITH A CORRECTION. WBI suspended operations in October 2025 after more than 20 years as AFRL's nonprofit innovation partner. Its board planned to revisit the institute's future in early 2026, and a few active projects moved to community organizations. The card, the downtown story card and the network graph no longer describe it as operating.",
+      "targets": ["wbi"]
+    },
+    {
+      "id": "vq-adversary",
+      "title": "AFRL \"~$1B adversary system-of-systems analysis\" vehicle",
+      "tag": "CONTRACT RADAR · CORRECTION",
+      "status": "verified",
+      "correction": true,
+      "query": "SAM.gov notice FA8750-26-S-7003 (read through a public mirror, governmentcontracts.us; SAM.gov itself did not load), cross-checked against the original January 2026 trade-press mention.",
+      "note": "The radar carried a ~$1B AFRL competition for adversary system-of-systems analysis as a Wright-Patterson vehicle, graded [V] on a single trade-press mention.",
+      "finding": "RESOLVED, WITH A CORRECTION. The notice is FA8750-26-S-7003, \"REDACT\" (Research, Engineering, Development and Analysis for Cyber Targeting), an Advanced Research Announcement from the AFRL Information Directorate in Rome, NY, posted 7 Jan 2026: about $999.9M across multiple awards, white papers first, individual awards typically $1M to $100M. It is not a Wright-Patterson vehicle and not a single $1B contract, so it is off the radar. No award was found as of 2 Dec 2026. The mirror is an aggregator; confirm on SAM.gov before relying on the terms.",
+      "targets": []
+    },
+    {
+      "id": "vq-afrl",
+      "title": "AFRL lay-down at Wright-Patterson",
+      "tag": "MAP REF A-03 · CORRECTION",
+      "status": "partial",
+      "correction": true,
+      "query": "afresearchlab.com: \"AFRL redesigns for strategic advantage\" (27 Apr 2026) and the About page; af.mil AFRL fact sheet (current as of Oct 2021).",
+      "note": "The card listed HQ, Aerospace Systems, Sensors, Materials & Manufacturing and the 711th HPW at Wright-Patterson, with an open note to confirm the lay-down.",
+      "finding": "PARTLY RESOLVED, WITH A CORRECTION. In April 2026 AFRL announced a redesign into seven organizations: the Foundational Technology, Air Warfare, Space Warfare, and Information & Spectrum Warfare directorates, a Technology Transition Office, a Systems Technology Office and the 711th Human Performance Wing. The old directorate list is replaced. STILL OPEN: the announcement is datelined Wright-Patterson but does not say where each new element sits.",
+      "targets": []
+    },
+    {
+      "id": "vq-amac",
+      "title": "AFRL AMAC status after the April 2026 reset",
+      "tag": "CONTRACT RADAR · STATUS",
+      "status": "partial",
+      "query": "SAM.gov notices FA8652-26-R-0001 and FA8652-26-R-0006 (read through HigherGov's mirror; SAM.gov itself did not load); Washington Technology, 14 Apr and 14 May 2026.",
+      "note": "The radar reported AMAC as revived in draft (May 2026) with no confirmed final RFP.",
+      "finding": "PARTLY RESOLVED. Washington Technology confirms the April 2026 cancellation and the May 2026 revival as draft FA8652-26-R-0006, naming five technology areas (air, space, cybersecurity and electronic warfare, cross-domain solutions, basic research). HigherGov's mirror shows the draft's response deadline moved from 15 Jun to 30 Oct 2026 and the notice marked cancelled on 5 Oct 2026. No final RFP or award was found. STILL OPEN: what the October cancellation means for the program; confirm on SAM.gov.",
+      "targets": []
+    },
+    {
+      "id": "vq-udri",
+      "title": "UDRI $850M contract terms",
+      "tag": "MAP REF C-09 · CONTRACT RADAR",
+      "status": "verified",
+      "query": "USASpending.gov award record FA8684-26-D-B001 (queried 2026-12-02); DoD announcement text as republished by ClearanceJobs, 13 Mar 2026.",
+      "note": "The radar marked the March 2026 award's period of performance [V] pending the award record.",
+      "finding": "RESOLVED. FA8684-26-D-B001 is an $850M sole-source IDIQ from the Air Force Rapid Sustainment Office for rapid operational capabilities and manufacturing for optimized readiness (ROCMOR). The award record's ordering period runs 15 Mar 2026 to 15 Mar 2031; DoD gives completion by 15 Mar 2033. Two orders, $67.2M obligated as of 2 Dec 2026.",
+      "targets": []
+    },
+    {
+      "id": "vq-parallax",
+      "title": "Parallax Advanced Research program roles",
+      "tag": "MAP REF C-14",
+      "status": "verified",
+      "query": "parallaxresearch.org home and About pages, read 2026-12-02.",
+      "note": "The card marked Parallax's program roles as unverified.",
+      "finding": "RESOLVED. Parallax, a 501(c)(3) nonprofit, manages the state-funded Ohio Federal Research Network with Ohio State, holds AFRL's seven-year $97.5M MATRIX contract (including a $5M GEOINT detection-algorithms project), runs OnRamp Hub: Ohio for the Defense Innovation Unit, and supports Ohio's Defense Manufacturing Community. Its pages read for this check do not give a street address.",
+      "targets": ["plx"]
+    },
+    {
+      "id": "vq-recheck",
+      "title": "Card details not re-confirmed in December 2026",
+      "tag": "MAP REF C-08b · C-08c · C-13",
+      "status": "open",
+      "query": "NASK and Project Kona: Dayton Daily News reporting (would not load). J.F. Taylor: company site or contract record naming NASIC work. Core4ce and Azimuth: the 2024 acquisition release (BusinessWire, would not load).",
+      "note": "Three claims rest on pages that could not be opened in the December 2026 source pass, or only on job postings. They are marked [V] on their cards until a primary source is read.",
+      "finding": "",
+      "targets": ["nask", "jft", "core4ce"]
+    },
+    {
+      "id": "vq-655",
+      "title": "655th ISRW current squadron lay-down",
+      "tag": "MAP REF R-01 · LOAD-BEARING CLAIM",
+      "status": "verified",
+      "correction": true,
+      "query": "445aw.afrc.af.mil → 655th ISRW / 655th ISRG official pages (fetched Jul 2026); afrc.af.mil 655th ISRW unit page (fetched Dec 2026).",
+      "note": "The squadron breakdown originally rested on a 2018 fact sheet. Units reorganize; flagged high priority because the 14th IS acquisition-intelligence mission is a load-bearing claim on this map.",
+      "finding": "RESOLVED, WITH A CORRECTION. The official page confirms the 14th IS (acquisitions: intelligence supportability, materiel lifecycle, partnered with AFLCMC’s 21st IS) and the 64th IS (HUMINT; directly supports NASIC’s Global Exploitation Group) at WPAFB. But the 71st IS is now at FORT MEADE, MD, not WPAFB as the 2018 sheet implied; it supports NASIC’s Geospatial & Signatures Intelligence Group from there. The 655th ISRG now lists seven squadrons, not three. Wing: 1,100+ personnel, 10th AF, two groups, 14 squadrons, seven states. Dashboard corrected. (Dec 2026: the 445aw pages did not load; the AFRC unit page confirms the wing's mission and customers.)",
+      "targets": ["w655"]
+    },
+    {
+      "id": "vq-kbr",
+      "title": "KBR–Macaulay-Brown acquisition",
+      "tag": "MAP REF C-03 · DASHBOARD ERROR FOUND",
+      "status": "verified",
+      "correction": true,
+      "query": "SEC filings (HII 8-K and FY2021 10-K), Veritas Capital release, Washington Technology, KippsDeSanto deal announcement.",
+      "note": "The dashboard claimed KBR acquired Dayton’s Macaulay-Brown (\"MacB\") in 2018, graded [V].",
+      "finding": "RESOLVED — THE CLAIM WAS FALSE. MacB was acquired by ALION SCIENCE AND TECHNOLOGY (a Veritas Capital portfolio company) in Aug 2018. Alion was then acquired by HUNTINGTON INGALLS INDUSTRIES for $1.65B, closing 19 Aug 2021, into HII’s Technical Solutions division. KBR was never part of that chain. KBR Wyle remains a NASIC contract awardee; that part stands. The MacB lineage claim has been removed and replaced with the corrected chain. This is exactly what the queue is for.",
+      "targets": []
+    },
+    {
+      "id": "vq-crypto",
+      "title": "DoD-specific crypto-analytics contract awards",
+      "tag": "NO MAP NODE · CENTRAL ANALYTIC QUESTION · FINDING CORRECTED",
+      "status": "verified",
+      "correction": true,
+      "query": "USASpending.gov API (spending_by_award), run 2026-11-10: recipient search “Chainalysis”, “TRM Labs”, “Elliptic” · awarding agency Department of Defense (toptier) · contracts (A–D) and IDVs · FY2008 → 2026-11-10; then each award’s detail record for office, funding office and place of performance. Same search across all agencies as a control.",
+      "note": "Distinguishes confirmed DoD purchases from the well-documented Treasury/DOJ/DHS buys already on file.",
+      "finding": "RESOLVED — DoD HAS BOUGHT CRYPTO ANALYTICS, BUT NOT IN DAYTON. The earlier “no DoD award found” was wrong. USASpending lists six DoD contracts to the three vendors, $7,677,380 obligated, every one awarded by Air Force contracting: Chainalysis ×4 (FA714618M0419, $110,500, 2018; FA714620P0919, $799,740, 2020; FA714622PB004, $2,266,375, 2022; FA481422P0038, $6,250, 2022, funded by HQ USSOCOM J3), Elliptic ×1 (FA714624C0017, $3,494,525, 2024) and TRM Labs ×1 (FA714625P0003, $999,990, 2025). Five were awarded by office “FA7146 SAF OC PK” and one by “FA4814 6 CONS PK”. Places of performance: Tampa, FL (five) and New York, NY (one). None names Dayton, WPAFB or an Ohio place of performance, so the map’s position holds: the region is not a documented crypto-analytics buyer. No DoD IDVs to any of the three. For scale, civilian buys dwarf these: the same search across all agencies returns 100+ Chainalysis contracts (largest $26.8M, IRS) and TRM’s $94.7M ICE contract (2026). One DoD hit was a name collision (“Elliptical Surveys Inc”, Army, 2007) and is excluded. Inca Digital Federal, a smaller crypto-intelligence firm, adds two DoD SBIR awards: a Phase II described as “NEW DARPA SBIR PHASE II” (W912CG22C0004, $4,714,374, from 2022-01-03; contracted and funded through Army offices W6QK and W1D1) and a 2020 Air Force Phase I (FA864920P0510, $44,940; office “FA8649 USAF SBIR STTR CNTRCTNG AFRL”, funded by AFRL). Both list Washington, DC as the place of performance, so neither is Dayton delivery either. (Dec 2026: the TRM order FA714625P0003 now shows $1,333,320 obligated; the panel in Contracts uses current obligations.)",
+      "targets": []
+    },
+    {
+      "id": "vq-primes",
+      "title": "National primes’ Dayton-area footprint",
+      "tag": "MAP REF C-15a–d · 4 ORGS",
+      "status": "partial",
+      "query": "USASpending.gov API, DoD contracts (A–D) with place of performance Greene County (FIPS 39057) or Montgomery County (39113), OH: award search run 2026-11-10 (awards with activity since 2023-10-01), and obligations by recipient run 2026-12-02 (action dates 2023-10-01 to 2026-12-01). Recipient names were checked for collisions.",
+      "note": "Confirms whether these primes have documented Dayton-area delivery, or whether the presence is reputational only.",
+      "targets": ["leidos", "caci", "gdit"],
+      "finding": "PARTLY RESOLVED — THREE OF FOUR DOCUMENTED, PERATON IS NOT. Leidos ($32.3M obligated locally since Oct 2023), CACI ($106.0M, nearly all the DEAMS award) and GDIT (about $0 in the window; older AFRL-era and 2021 Navy awards only) have contracts performed in the WPAFB counties. Peraton has no DoD contract performed there in the window, only a $10,877 VA equipment-relocation order, so it stays [V]. The same pull documented larger local performers that were not on the map: HII Mission Technologies, Applied Research Solutions, MTSI, ARCTOS, Radiance and others. Since Dec 2026 they have their own cards under the scope rule in the Method section. Place of performance shows delivery, not office locations."
+    },
+    {
+      "id": "vq-booz",
+      "title": "Booz Allen digital-asset practice vs. Dayton delivery",
+      "tag": "MAP REF C-06",
+      "status": "verified",
+      "query": "USASpending.gov API (spending_by_award), run 2026-11-10: recipient “Booz Allen Hamilton” · place of performance Greene or Montgomery County, OH · contracts with activity 2023-10-01 → 2026-11-10; every award description read. boozallen.com sitemap searched for digital-asset, blockchain and crypto pages.",
+      "note": "Checks whether the corporate digital-asset practice has any documented tie to the Dayton delivery site, or is purely a national capability.",
+      "targets": ["booz"],
+      "finding": "RESOLVED — NO DOCUMENTED TIE. Booz Allen has 12 contract awards performed in the WPAFB counties ($386.6M total value): AFLCMC survivability and combat-effectiveness analysis, special-access-program information assurance, B-52/B-1 support, AFRL microelectronics and similar. None of the 12 descriptions mentions crypto, blockchain or digital assets. boozallen.com publishes blockchain explainers (“Blockchain 101”, a defense supply-chain piece) but no digital-assets practice page was found. The Beavercreek hub is documented Air Force engineering and security work; the corporate blockchain interest is national and has no documented Dayton delivery."
+    },
+    {
+      "id": "vq-blueash",
+      "title": "123rd Air Control Squadron current status",
+      "tag": "MAP REF G-02",
+      "status": "verified",
+      "query": "DVIDS releases from the 178th Wing (Jun 2023, Mar 2024, Dec 2025); nationalguard.mil and ang.af.mil.",
+      "note": "The unit was carried as unverified [V]; it is a command-and-control unit rather than an intelligence unit.",
+      "finding": "RESOLVED. The 123rd ACS is active: nearly 300 Airmen returned from deployment in December 2025, and the unit marked its 75th anniversary in 2023. Air Force and National Guard releases describe it as \"the 178th Wing’s 123rd Air Control Squadron\", so the wing whose ISR group partners with NASIC also fields a squadron in the Cincinnati suburbs. Its mission is command and control, not intelligence: geographic reach, not an analytic node.",
+      "targets": ["blueash"]
+    },
+    {
+      "id": "vq-rome",
+      "title": "AFRL information/cyber directorate location",
+      "tag": "MAP REF A-03",
+      "status": "verified",
+      "query": "AFRL/RI pages, AFRL Summer Faculty Fellowship lab listing, CNY Defense Alliance, Rome Research Site visitor documents (Jul 2026); af.mil AFRL fact sheet (Dec 2026).",
+      "note": "Checks where AFRL's information and cyber S&T directorate sits.",
+      "finding": "RESOLVED — CONFIRMED. AFRL’s Information Directorate (AFRL/RI) is at the Rome Research Site, 525 Brooks Rd, Rome, NY; it is not resident at WPAFB. (Dec 2026: the July note gave 700+ civilian scientists and engineers; that figure could not be re-confirmed and is no longer on the card. AFRL also publishes research topics on Publicly Available Information collection.)",
+      "targets": []
+    },
+    {
+      "id": "vq-alt",
+      "title": "Altamira precise location",
+      "tag": "MAP REF C-05",
+      "status": "verified",
+      "query": "Place lookup on the registered business address; altamiracorp.com locations page (Dec 2026).",
+      "note": "Dossier hedged \"Fairborn/Beavercreek [V]\" from job-posting inference only.",
+      "finding": "RESOLVED. Altamira Technologies Corporation, 2850 Presidential Dr, Suite 200, Fairborn, OH 45324. Fairborn, not Beavercreek. Hedge removed.",
+      "targets": ["alt"]
+    },
+    {
+      "id": "vq-ota",
+      "title": "OTA consortia used by AFRL and AFLCMC",
+      "tag": "MONEY FLOW · OTA CONSORTIA",
+      "status": "partial",
+      "query": "GAO-22-105357, \"Other Transaction Agreements: DOD Can Improve Planning for Consortia Awards\" (20 Sep 2022).",
+      "note": "Other Transaction Authority awards often run through consortia; which consortia carry AFRL and AFLCMC work, and on what terms, is not published centrally.",
+      "finding": "PARTIALLY RESOLVED. GAO found DoD increasingly awards OTAs through consortia and does not systematically track which consortia receive awards, which explains why a consortium-by-consortium list for the corridor is hard to assemble. STILL OPEN: which consortia carry AFRL and AFLCMC technology areas, and their membership terms.",
+      "targets": []
+    },
+    {
+      "id": "vq-afit",
+      "title": "AFIT student body",
+      "tag": "MAP REF A-05",
+      "status": "verified",
+      "query": "afit.edu home and admissions pages, read 2026-11-10 and 2026-12-02.",
+      "note": "Documents whom AFIT's graduate programs serve.",
+      "finding": "RESOLVED. AFIT's graduate school admits U.S. military (all branches), DoD civilian employees, DoD contractors, critical-infrastructure employees and international military officers sponsored by their governments; other applicants must establish one of those affiliations before admission.",
+      "targets": ["afit"]
+    }
+  ]
+}

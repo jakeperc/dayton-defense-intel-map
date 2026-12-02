@@ -1,0 +1,36 @@
+{
+  "$comment": "Relationship graph centred on NASIC. positions are SVG coordinates in a 900x700 viewBox, keyed by organization id from sites.json. Every edge must be documented on one of its two cards. dashed = support relationship; highlight = brass (contract or key bridge).",
+  "positions": {
+    "aflcmc": [450, 70],
+    "radiance": [230, 110],
+    "mtsi": [140, 215],
+    "epsilon": [110, 330],
+    "alt": [140, 445],
+    "xandar": [230, 550],
+    "riv": [670, 110],
+    "apogee": [760, 215],
+    "kbr": [790, 330],
+    "spa": [760, 445],
+    "nasic": [450, 330],
+    "nsic": [450, 540],
+    "decibel": [640, 560],
+    "w178": [290, 640],
+    "w655": [560, 650]
+  },
+  "edges": [
+    { "a": "nasic", "b": "radiance", "label": "NOVASTAR ·22", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "mtsi", "label": "NOVASTAR", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "epsilon", "label": "NOVASTAR", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "alt", "label": "NOVASTAR", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "xandar", "label": "NOVASTAR", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "riv", "label": "ASTRA ·26", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "apogee", "label": "ASTRA", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "kbr", "label": "ASTRA", "dashed": false, "highlight": true },
+    { "a": "nasic", "b": "spa", "label": "ASTRA", "dashed": false, "highlight": true },
+    { "a": "aflcmc", "b": "nasic", "label": "awards both IDIQs", "dashed": true, "highlight": false },
+    { "a": "nasic", "b": "nsic", "label": "2022 spin-out, co-located", "dashed": true, "highlight": false },
+    { "a": "nasic", "b": "w178", "label": "ISR Group partners with NASIC (ANG)", "dashed": true, "highlight": true },
+    { "a": "nasic", "b": "w655", "label": "655th ISRW supports NASIC (AFRC)", "dashed": true, "highlight": true },
+    { "a": "nasic", "b": "decibel", "label": "supports NASIC", "dashed": true, "highlight": false }
+  ]
+}

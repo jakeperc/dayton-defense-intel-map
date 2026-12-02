@@ -1,0 +1,293 @@
+{
+  "$comment": "Contracts section. checked: the date the radar statuses were last verified (drives the radar caption). radar status: compete | active | recurring | track; grades D | I | V; a radar card with [V] anywhere needs 'verify' (a watchlist id). sources everywhere: [{title, publisher, url, published?, accessed, note?}]. visibility and crypto feed the two panels after the ledger; amounts are USD obligations as returned by USASpending on the stated date. usaspending_filters drives the live pull; end_date 'today' is replaced with the visitor's date.",
+  "checked": "2026-12-02",
+  "radar": [
+    {
+      "title": "NASIC NOVASTAR — $4.797B S&TI analytic support IDIQ",
+      "sub": "AFLCMC/PZI (FA8604) · NASIC-FUNDED · AWARDED AUG 2022",
+      "status": "active",
+      "chip": "ACTIVE ORDERING",
+      "cells": [
+        {
+          "label": "What it is",
+          "html": "Multiple-award IDIQ for NASIC research, development and sustainment of scientific and technical intelligence (S&TI) analytic capabilities. Announced 19 Aug 2022 after 10 offers; work primarily in Dayton; completion by 22 Aug 2033."
+        },
+        {
+          "label": "Awardees",
+          "html": "Altamira (FA8604-22-D-B005), Epsilon C5I (B006), MTSI (B007), Radiance (B008), Xandar, a KBR–NASK joint venture (B009)."
+        },
+        {
+          "label": "Ordering so far",
+          "html": "<b>119 orders, $562.4M obligated</b> across the five awards: Radiance $174.4M, Altamira $163.9M, MTSI $104.5M, Epsilon C5I $67.7M, Xandar $51.8M (USASpending, 2 Dec 2026)."
+        }
+      ],
+      "grade": "D",
+      "sources": [
+        { "title": "Altamira, four other companies to support NASIC under $4.8B IDIQ", "publisher": "Potomac Officers Club", "url": "https://www.potomacofficersclub.com/news/altamira-four-other-companies-to-support-nasic-under-4-8b-idiq/", "published": "2022-08-22", "accessed": "2026-12-02" },
+        { "title": "Epsilon C5I wins NOVASTAR", "publisher": "Intelligence Community News", "url": "https://intelligencecommunitynews.com/epsilon-c5i-wins-novastar/", "published": "2022-08-31", "accessed": "2026-12-02" },
+        { "title": "NOVASTAR IDIQ, FA8604-22-D-B008 (Radiance)", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700", "accessed": "2026-12-02" }
+      ]
+    },
+    {
+      "title": "NASIC ASTRA — $866M A&AS IDIQ",
+      "sub": "AFLCMC/PZI (FA8604) · NASIC-FUNDED · ANNOUNCED MAY 2026",
+      "status": "active",
+      "chip": "ORDERING STARTED",
+      "cells": [
+        {
+          "label": "What it is",
+          "html": "Advisory Support and Technical Requirement Administration: advisory-and-assistance services for NASIC. Announced 6 May 2026 after four offers, with $20,000 obligated at award; DoD gives completion by 30 Jun 2034."
+        },
+        {
+          "label": "Awardees",
+          "html": "Apogee (FA8604-26-D-B003), Riverside Research (B005), SPA (B006), KBR Wyle (B009)."
+        },
+        {
+          "label": "Ordering so far",
+          "html": "<b>Four orders of $5,000</b>, one per awardee: the $20,000 obligated at award (USASpending, 2 Dec 2026). The award records' current period runs 1 Jul 2026 to 30 Jun 2031."
+        },
+        {
+          "label": "Lineage [I]",
+          "html": "Follows Riverside Research's single-award NASIC A&AS contracts of 2015, 2017 and 2022."
+        }
+      ],
+      "grade": "D",
+      "sources": [
+        { "title": "Apogee, KBR, Riverside, SPA win $866M intelligence support contract (DoD announcement text)", "publisher": "ClearanceJobs", "url": "https://news.clearancejobs.com/2026/05/07/apogee-kbr-riverside-spa-win-866m-intelligence-support-contract/", "published": "2026-05-07", "accessed": "2026-12-02" },
+        { "title": "Air Force wraps up awards for $866M advisory, assistance contract", "publisher": "Washington Technology", "url": "https://washingtontechnology.com/companies/2026/05/air-force-wraps-awards-866m-advisory-assistance-contract/413394/", "published": "2026-05-07", "accessed": "2026-12-02" },
+        { "title": "ASTRA IDIQ, FA8604-26-D-B005 (Riverside)", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB005_9700", "accessed": "2026-12-02" }
+      ]
+    },
+    {
+      "title": "UDRI ROCMOR — $850M IDIQ",
+      "sub": "AIR FORCE RAPID SUSTAINMENT OFFICE (FA8684) · AWARDED MAR 2026",
+      "status": "active",
+      "chip": "ACTIVE ORDERING",
+      "cells": [
+        {
+          "label": "What it is",
+          "html": "Sole-source IDIQ to the University of Dayton Research Institute (FA8684-26-D-B001) for rapid operational capabilities and manufacturing for optimized readiness."
+        },
+        {
+          "label": "Period",
+          "html": "Ordering 15 Mar 2026 to 15 Mar 2031 (award record); completion by 15 Mar 2033 (DoD)."
+        },
+        {
+          "label": "Ordering so far",
+          "html": "<b>Two orders, $67.2M obligated</b> (USASpending, 2 Dec 2026)."
+        }
+      ],
+      "grade": "D",
+      "sources": [
+        { "title": "ROCMOR IDIQ, FA8684-26-D-B001", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA868426DB001_9700", "accessed": "2026-12-02" },
+        { "title": "Air Force awards University of Dayton Research Institute $850M IDIQ (DoD announcement text)", "publisher": "ClearanceJobs", "url": "https://news.clearancejobs.com/2026/03/13/air-force-awards-university-of-dayton-research-institute-850m-idiq/", "published": "2026-03-13", "accessed": "2026-12-02" }
+      ]
+    },
+    {
+      "title": "AFRL AMAC — ~$10B multiple-award S&T IDIQ",
+      "sub": "AFRL CONTRACTING (FA8652) · UNCLASSIFIED S&T, ALL DIRECTORATES",
+      "status": "track",
+      "chip": "DRAFT CANCELLED OCT 2026 [V]",
+      "verify": "vq-amac",
+      "cells": [
+        {
+          "label": "Timeline",
+          "html": "Solicitation FA8652-26-R-0001 (January 2026) → <b>canceled April 2026</b> → revived as draft FA8652-26-R-0006 (14 May 2026, responses due 15 Jun)."
+        },
+        {
+          "label": "Structure",
+          "html": "5-year base plus three 1-year options; $500 minimum guarantee per awardee; dollars flow only through later task orders. The revived notice names five technology areas: air, space, cybersecurity and electronic warfare, cross-domain solutions, and basic research."
+        },
+        {
+          "label": "Status now [V]",
+          "html": "A public mirror of SAM.gov shows the draft's response deadline moved to 30 Oct 2026, then the notice marked cancelled on 5 Oct 2026. No final RFP or award was found (Watchlist vq-amac)."
+        }
+      ],
+      "grade": "D",
+      "sources": [
+        { "title": "Air Force Research Laboratory brings $10B vehicle back from the dead", "publisher": "Washington Technology", "url": "https://www.washingtontechnology.com/contracts/2026/05/air-force-research-laboratory-brings-10b-vehicle-back-dead/413540/", "published": "2026-05-14", "accessed": "2026-12-02" },
+        { "title": "AFRL posts draft RFP for R&D MAC", "publisher": "Intelligence Community News", "url": "https://intelligencecommunitynews.com/afrl-posts-draft-rfp-for-rd-mac/", "published": "2026-01-05", "accessed": "2026-12-02" },
+        { "title": "AMAC draft solicitation FA8652-26-R-0006 (mirror of the SAM.gov notice)", "publisher": "HigherGov", "url": "https://www.highergov.com/contract-opportunity/air-force-research-laboratory-afrl-multiple-awar-fa8652-26-r-0006-s-d6056/", "accessed": "2026-12-02", "note": "aggregator" }
+      ]
+    }
+  ],
+  "ledger": [
+    {
+      "vehicle": "NOVASTAR S&TI analytic support IDIQ",
+      "primes": "Altamira · Epsilon C5I · MTSI · Radiance · Xandar",
+      "amount": "$4.797B ceiling",
+      "date": "Aug 2022",
+      "notes": "NASIC-funded; $562.4M ordered so far; work primarily in Dayton; completion Aug 2033",
+      "grade": "D",
+      "sources": [ { "title": "NOVASTAR IDIQ, FA8604-22-D-B008", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700", "accessed": "2026-12-02" } ]
+    },
+    {
+      "vehicle": "ASTRA A&AS IDIQ",
+      "primes": "Apogee · KBR Wyle · Riverside · SPA",
+      "amount": "$866M ceiling",
+      "date": "May 2026",
+      "notes": "NASIC-funded; $20,000 ordered so far; completion Jun 2034",
+      "grade": "D",
+      "sources": [ { "title": "ASTRA IDIQ, FA8604-26-D-B005", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB005_9700", "accessed": "2026-12-02" } ]
+    },
+    {
+      "vehicle": "ROCMOR IDIQ",
+      "primes": "Univ. of Dayton Research Institute",
+      "amount": "$850M ceiling",
+      "date": "Mar 2026",
+      "notes": "Rapid Sustainment Office; $67.2M ordered so far; ordering to Mar 2031",
+      "grade": "D",
+      "sources": [ { "title": "ROCMOR IDIQ, FA8684-26-D-B001", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA868426DB001_9700", "accessed": "2026-12-02" } ]
+    },
+    {
+      "vehicle": "EPASS task order (AFLCMC/HN)",
+      "primes": "Applied Research Solutions (COLSA significant sub)",
+      "amount": "$1.22B over 5 years",
+      "date": "Feb 2025",
+      "notes": "Engineering, professional and administrative support",
+      "grade": "D",
+      "sources": [ { "title": "AFLCMC/HN announces ARS awardee, COLSA significant sub", "publisher": "COLSA", "url": "https://colsa.com/aflcmc-hn/", "published": "2025-02-26", "accessed": "2026-12-02" } ]
+    },
+    {
+      "vehicle": "WPAFB civil engineering facility & equipment support IDIQ",
+      "primes": "C. Martin Co. (North Las Vegas, NV)",
+      "amount": "$125M ceiling",
+      "date": "Jan 2026",
+      "notes": "FA8601-26-D-0002; facility support for NASIC, 88th ABW, 711th HPW, AF Petroleum Lab and AFRL",
+      "grade": "D",
+      "sources": [
+        { "title": "CE facility equipment support follow-on, FA8601-26-D-0002", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860126D0002_9700", "accessed": "2026-12-02" },
+        { "title": "C. Martin Co. wins $125M Air Force IDIQ for civil engineering services", "publisher": "EnvZone", "url": "https://envzone.com/award-record/c-martin-co-wins-125m-air-force-idiq-for-civil-engineering-services", "published": "2026-01-29", "accessed": "2026-12-02", "note": "aggregator" }
+      ]
+    },
+    {
+      "vehicle": "NASIC A&AS (single-award)",
+      "primes": "Riverside Research",
+      "amount": "$200M",
+      "date": "Sep 2022",
+      "notes": "Five-year single award",
+      "grade": "D",
+      "sources": [ { "title": "Riverside Research wins 5-year, $200M NASIC contract", "publisher": "Riverside Research", "url": "https://riversideresearch.org/insights/riverside-research-wins-5-year-200m-nasic-contract", "published": "2022-09-12", "accessed": "2026-12-02" } ]
+    },
+    {
+      "vehicle": "NASIC A&AS (earlier single awards)",
+      "primes": "Riverside Research (+ Deloitte, UDRI teammates)",
+      "amount": "$99M / $49M",
+      "date": "2017 / 2015",
+      "notes": "Shows a long incumbency on NASIC A&AS",
+      "grade": "D",
+      "sources": [
+        { "title": "Riverside Research awarded $99M NASIC contract", "publisher": "PR Newswire (Riverside Research)", "url": "https://prnewswire.com/news-releases/riverside-research-awarded-99m-nasic-contract-300562784.html", "published": "2017-11-28", "accessed": "2026-12-02" },
+        { "title": "Riverside Research awarded $49 million NASIC contract", "publisher": "Riverside Research", "url": "https://riversideresearch.org/insights/riverside-research-awarded-49-million-nasic-contract", "published": "2015-01-26", "accessed": "2026-12-02" }
+      ]
+    },
+    {
+      "vehicle": "USACE I-ATLAS coastal mapping",
+      "primes": "Woolpert",
+      "amount": "$49.9M",
+      "date": "Mar 2026",
+      "notes": "Two years, to Mar 2028; a non-Air Force customer",
+      "grade": "D",
+      "sources": [ { "title": "Woolpert to support USACE I-ATLAS coastal mapping and nautical charting under $49.9M contract", "publisher": "PR Newswire (Woolpert)", "url": "https://www.prnewswire.com/news-releases/woolpert-to-support-usace-i-atlas-coastal-mapping-and-nautical-charting-efforts-under-49-9m-contract-302726275.html", "published": "2026-03-26", "accessed": "2026-12-02" } ]
+    }
+  ],
+  "visibility": {
+    "as_of": "2026-12-02",
+    "window": "Oct 2023 – Dec 2026",
+    "vehicles": [
+      { "name": "NOVASTAR", "awarded": "Aug 2022", "ceiling": "$4.797B", "awardees": 5, "orders": 119, "obligated": 562375443 },
+      { "name": "ASTRA", "awarded": "May 2026", "ceiling": "$866M", "awardees": 4, "orders": 4, "obligated": 20000 }
+    ],
+    "firms": [
+      { "org": "radiance", "name": "Radiance Technologies", "vehicle": "NOVASTAR", "local": 154443515, "all": 590309089 },
+      { "org": "alt", "name": "Altamira Technologies", "vehicle": "NOVASTAR", "local": 137978450, "all": 191613401 },
+      { "org": "mtsi", "name": "MTSI", "vehicle": "NOVASTAR", "local": 117664704, "all": 488864882 },
+      { "org": "epsilon", "name": "Epsilon C5I", "vehicle": "NOVASTAR", "local": 63398710, "all": 117133960 },
+      { "org": "xandar", "name": "Xandar", "vehicle": "NOVASTAR", "local": 49802530, "all": 50467348 },
+      { "org": "kbr", "name": "KBR Wyle Services", "vehicle": "ASTRA", "local": 195416956, "all": 3178056851 },
+      { "org": "riv", "name": "Riverside Research", "vehicle": "ASTRA", "local": 2616051, "all": 284865542 },
+      { "org": "apogee", "name": "Apogee Engineering", "vehicle": "ASTRA", "local": 5000, "all": 134263489 },
+      { "org": "spa", "name": "Systems Planning and Analysis", "vehicle": "ASTRA", "local": 5000, "all": 1042860076 }
+    ],
+    "fact": "NASIC's older NOVASTAR vehicle has carried $562.4M in orders; the newer ASTRA vehicle, $20,000. NOVASTAR's five awardees record between 24% and 99% of their DoD work in Greene and Montgomery counties. Three of the four ASTRA awardees record almost none there: Riverside 0.9%, Apogee and SPA under 0.01%.",
+    "inference": "ASTRA has barely started ordering, so part of the gap is timing. Riverside, Apogee and SPA also record little local performance on their other DoD work in this window; public data cannot say why (place-of-performance coding, classified work and subcontracting could each contribute). This is the map's own limit made visible: the work closest to NASIC is the least visible in the public record.",
+    "sources": [
+      { "title": "DoD contract obligations by recipient, Oct 2023 – Dec 2026, with and without a Greene/Montgomery County filter", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" },
+      { "title": "NOVASTAR IDIQ, FA8604-22-D-B008", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700", "accessed": "2026-12-02" },
+      { "title": "ASTRA IDIQ, FA8604-26-D-B005", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB005_9700", "accessed": "2026-12-02" }
+    ]
+  },
+  "crypto": {
+    "as_of": "2026-12-02",
+    "headline": "None of the eight DoD digital-asset analytics awards on record was performed in the Dayton area.",
+    "dod": [
+      { "vendor": "Inca Digital", "award": "W912CG22C0004", "url": "https://www.usaspending.gov/award/CONT_AWD_W912CG22C0004_9700_-NONE-_-NONE-", "obligated": 4714374, "year": "2022", "buyer": "DARPA SBIR Phase II, contracted through Army offices (announced Sep 2022; record starts Jan 2022)", "place": "Washington, DC" },
+      { "vendor": "Elliptic", "award": "FA714624C0017", "url": "https://www.usaspending.gov/award/CONT_AWD_FA714624C0017_9700_-NONE-_-NONE-", "obligated": 3494525, "year": "2024", "buyer": "Air Force office FA7146 (SAF OC PK)", "place": "Tampa, FL" },
+      { "vendor": "Chainalysis", "award": "FA714622PB004", "url": "https://www.usaspending.gov/award/CONT_AWD_FA714622PB004_9700_-NONE-_-NONE-", "obligated": 2266375, "year": "2022", "buyer": "Air Force office FA7146 (SAF OC PK)", "place": "Tampa, FL" },
+      { "vendor": "TRM Labs", "award": "FA714625P0003", "url": "https://www.usaspending.gov/award/CONT_AWD_FA714625P0003_9700_-NONE-_-NONE-", "obligated": 1333320, "year": "2025", "buyer": "Air Force office FA7146, funded by HQ ACC", "place": "Tampa, FL" },
+      { "vendor": "Chainalysis", "award": "FA714620P0919", "url": "https://www.usaspending.gov/award/CONT_AWD_FA714620P0919_9700_-NONE-_-NONE-", "obligated": 799740, "year": "2020", "buyer": "Air Force office FA7146, funded by Washington Headquarters Services", "place": "New York, NY" },
+      { "vendor": "Chainalysis", "award": "FA714618M0419", "url": "https://www.usaspending.gov/award/CONT_AWD_FA714618M0419_9700_-NONE-_-NONE-", "obligated": 110500, "year": "2018", "buyer": "Air Force office FA7146 (SAF OC PK)", "place": "Tampa, FL" },
+      { "vendor": "Inca Digital", "award": "FA864920P0510", "url": "https://www.usaspending.gov/award/CONT_AWD_FA864920P0510_9700_-NONE-_-NONE-", "obligated": 44940, "year": "2020", "buyer": "AFRL SBIR Phase I", "place": "Washington, DC" },
+      { "vendor": "Chainalysis", "award": "FA481422P0038", "url": "https://www.usaspending.gov/award/CONT_AWD_FA481422P0038_9700_-NONE-_-NONE-", "obligated": 6250, "year": "2022", "buyer": "Air Force office FA4814 (6 CONS PK), funded by HQ USSOCOM J3", "place": "Tampa, FL" }
+    ],
+    "civilian": [
+      { "vendor": "TRM Labs", "award": "70CMSD26C00000005", "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26C00000005_7012_-NONE-_-NONE-", "obligated": 94655840, "year": "2026", "buyer": "ICE, Homeland Security Investigations", "place": "Fairfax, VA" },
+      { "vendor": "Chainalysis", "award": "205AE923C00010", "url": "https://www.usaspending.gov/award/CONT_AWD_205AE923C00010_2050_-NONE-_-NONE-", "obligated": 26769479, "year": "2023", "buyer": "IRS", "place": "Denver, CO" }
+    ],
+    "note": "All eight DoD awards total $12.8M. Two civilian awards are shown for scale; each is larger than all eight DoD awards combined. Amounts are obligations recorded on each award as of 2 Dec 2026.",
+    "sources": [
+      { "title": "Pentagon contracts with Inca Digital for security-focused digital asset mapping tool", "publisher": "Cointelegraph", "url": "https://cointelegraph.com/news/pentagon-contracts-with-inca-digital-for-security-focused-digital-asset-mapping-tool", "published": "2022-09-23", "accessed": "2026-12-02" },
+      { "title": "Award records linked in each row", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+    ]
+  },
+  "offices": [
+    {
+      "name": "AFLCMC contracting (AFLCMC/PZI)",
+      "key": "FA8604 · NASIC-FUNDED IDIQS",
+      "body": "Awarded both NASIC analytic-support IDIQs, NOVASTAR (2022) and ASTRA (2026), and their task orders, funded by NASIC offices.",
+      "link": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700",
+      "link_text": "NOVASTAR award record →"
+    },
+    {
+      "name": "Air Force Rapid Sustainment Office",
+      "key": "FA8684 · ROCMOR",
+      "body": "Awarded UDRI's $850M ROCMOR IDIQ in March 2026.",
+      "link": "https://www.usaspending.gov/award/CONT_IDV_FA868426DB001_9700",
+      "link_text": "ROCMOR award record →"
+    },
+    {
+      "name": "USASpending.gov",
+      "key": "AWARD RECORDS · ~90-DAY DOD LAG",
+      "body": "Award-level records behind every obligation figure on this page. DoD contract data in FPDS, which feeds USASpending, is subject to a 90-day delay.",
+      "link": "https://www.fpds.gov/common/html/dodDataAvailability.html",
+      "link_text": "FPDS: DoD data availability →"
+    },
+    {
+      "name": "DoD daily contract announcements",
+      "key": "LARGE AWARDS, ANNOUNCED SAME DAY",
+      "body": "Faster than USASpending for large awards; NOVASTAR, ASTRA and ROCMOR were all announced there. The daily page has been headed \"$7.5 million and above\"; DFARS 205.303 now sets the DoD announcement threshold at $9 million.",
+      "link": "https://www.acquisition.gov/dfars/205.303-announcement-contract-awards.",
+      "link_text": "DFARS 205.303 →"
+    }
+  ],
+  "usaspending_filters": {
+    "time_period": [
+      {
+        "start_date": "2023-10-01",
+        "end_date": "today"
+      }
+    ],
+    "award_type_codes": ["A", "B", "C", "D"],
+    "agencies": [
+      {
+        "type": "awarding",
+        "tier": "toptier",
+        "name": "Department of Defense"
+      }
+    ],
+    "place_of_performance_locations": [
+      { "country": "USA", "state": "OH", "county": "057" },
+      { "country": "USA", "state": "OH", "county": "113" }
+    ]
+  }
+}

@@ -1,0 +1,1325 @@
+{
+  "$comment": "Sites on the map and the organizations at each. Coordinates are verified place lookups. Every dossier row is a {label, text} pair; text may contain <b> tags. grade: D documented, I analytic inference, V verify. 'verify' links an org to a watchlist item id. sources: [{title, publisher, url, published (optional), accessed, note (optional)}]; accessed is the date the page was opened and checked against the card. 'Local record' rows use one measure throughout: DoD contract obligations with place of performance in Greene or Montgomery County, OH, action dates 2023-10-01 to 2026-12-01 (USASpending, queried 2026-12-02).",
+  "sites": [
+    {
+      "id": "blueash",
+      "label": "BLUE ASH",
+      "lat": 39.232,
+      "lon": -84.3783,
+      "members": [
+        {
+          "id": "blueash",
+          "name": "123rd ACS",
+          "sub": "BLUE ASH · 178th WING",
+          "type": "guard",
+          "dossier": {
+            "ref": "G-02",
+            "title": "123rd Air Control Squadron — Blue Ash ANGS",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Status [D]",
+                "text": "Active command-and-control squadron. Nearly 300 Airmen returned from deployment in December 2025. The unit marked its 75th anniversary in 2023."
+              },
+              {
+                "label": "Parent wing [D]",
+                "text": "<b>A unit of the 178th Wing</b> at Springfield-Beckley ANGB, the wing whose ISR Group partners with NASIC (G-01). Blue Ash, in Cincinnati's northern suburbs, is the corridor's southernmost military node."
+              },
+              {
+                "label": "Scope limit [I]",
+                "text": "Its mission is command and control, <b>not intelligence</b>; it does no NASIC analytic work. It is on the map for geography: it extends the 178th's footprint to the Cincinnati metro."
+              },
+              {
+                "label": "Also [D]",
+                "text": "Hosts recurring combined training with NATO partners; the March 2024 iteration included Lithuania and Hungary."
+              }
+            ],
+            "sources": [
+              { "title": "Home for the Holidays: 123rd Air Control Squadron returns from deployment", "publisher": "DVIDS (178th Wing)", "url": "https://www.dvidshub.net/news/554353/home-holidays-123rd-air-control-squadron-returns-deployment", "published": "2025-12-16", "accessed": "2026-12-02" },
+              { "title": "123rd Air Control Squadron celebrates 75th anniversary", "publisher": "DVIDS (178th Wing)", "url": "https://www.dvidshub.net/news/446160/123rd-air-control-squadron-celebrates-75th-anniversary", "published": "2023-06-04", "accessed": "2026-12-02" },
+              { "title": "123rd Air Control Squadron trains with NATO partners", "publisher": "DVIDS (178th Wing)", "url": "https://www.dvidshub.net/news/printable/469263", "published": "2024-03-22", "accessed": "2026-12-02" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dayton_dt",
+      "label": "DOWNTOWN DAYTON",
+      "lat": 39.7606,
+      "lon": -84.1949,
+      "members": [
+        {
+          "id": "wbi",
+          "name": "Wright Brothers Institute",
+          "sub": "OPERATIONS SUSPENDED OCT 2025",
+          "type": "network",
+          "dossier": {
+            "ref": "N-02",
+            "title": "Wright Brothers Institute (WBI)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Status [D]",
+                "text": "<b>Suspended operations in October 2025</b> after more than 20 years as AFRL's nonprofit innovation partner. Its board planned to revisit the institute's future in early 2026, and a few active projects moved to community organizations."
+              },
+              {
+                "label": "Correction",
+                "text": "Until December 2026 this card described WBI as running AFRL's Small Business Hub. That was out of date (Watchlist vq-wbi)."
+              }
+            ],
+            "sources": [
+              { "title": "Wright Brothers Institute suspends operations", "publisher": "WYSO", "url": "https://www.wyso.org/news/2025-10-27/wright-brothers-institute-suspends-operations", "published": "2025-10-27", "accessed": "2026-12-02" },
+              { "title": "Wright Brothers Institute suspends operations", "publisher": "WHIO", "url": "https://www.whio.com/news/local/wright-brothers-institute-suspends-operations/FYDP4V3FTZAGJLMTLRJA4FYXKQ", "published": "2025-10-24", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "afcea",
+          "name": "AFCEA Dayton-Wright",
+          "sub": "C4ISR PROFESSIONAL CHAPTER",
+          "type": "network",
+          "dossier": {
+            "ref": "N-03",
+            "title": "AFCEA Dayton-Wright Chapter",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Professional chapter focused on cyber, command and control, IT, communications and electronics for the defense, homeland-security and <b>intelligence</b> communities."
+              },
+              {
+                "label": "Events [D]",
+                "text": "Regular luncheons with Air Force acquisition leaders; the January 2026 luncheon featured a speaker from the Rapid Sustainment Office. Runs an Emerging Leaders group."
+              }
+            ],
+            "sources": [
+              { "title": "About Us", "publisher": "AFCEA Dayton-Wright Chapter", "url": "https://daytonwrightafcea.wildapricot.org/About-Us", "accessed": "2026-12-02" },
+              { "title": "January 15 luncheon", "publisher": "AFCEA Dayton-Wright Chapter", "url": "https://daytonwrightafcea.wildapricot.org/event-6052748", "published": "2026-01-15", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "udri",
+          "name": "UDRI",
+          "sub": "UNIVERSITY OF DAYTON",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-09",
+            "title": "Univ. of Dayton Research Institute",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Local record [D]",
+                "text": "The University of Dayton is the <b>largest recipient</b> of DoD contract obligations performed in Greene or Montgomery County since October 2023: $591.6M."
+              },
+              {
+                "label": "ROCMOR IDIQ [D]",
+                "text": "$850M sole-source IDIQ from the Air Force Rapid Sustainment Office (FA8684-26-D-B001, March 2026) for rapid operational capabilities and manufacturing for optimized readiness. Ordering runs to 15 Mar 2031 and work to 15 Mar 2033. Two orders, $67.2M obligated so far."
+              },
+              {
+                "label": "MASTR IDIQ [D]",
+                "text": "$200M AFRL IDIQ (FA2391-26-D-B007, April 2026) for multidisciplinary aerodynamics and structures research, running to 2036."
+              }
+            ],
+            "sources": [
+              { "title": "ROCMOR IDIQ, FA8684-26-D-B001", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA868426DB001_9700", "accessed": "2026-12-02" },
+              { "title": "Air Force awards University of Dayton Research Institute $850M IDIQ (DoD announcement text)", "publisher": "ClearanceJobs", "url": "https://news.clearancejobs.com/2026/03/13/air-force-awards-university-of-dayton-research-institute-850m-idiq/", "published": "2026-03-13", "accessed": "2026-12-02" },
+              { "title": "MASTR IDIQ, FA2391-26-D-B007", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA239126DB007_9700", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "ddca",
+          "name": "DaytonDefense",
+          "sub": "ASSN · DAYTON",
+          "type": "network",
+          "dossier": {
+            "ref": "N-01",
+            "title": "DaytonDefense + Dayton Development Coalition",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "DaytonDefense is the region's defense-contractor association; its mailing address is in Dayton (45409), care of the Dayton Development Coalition. The coalition is JobsOhio's partner for the 14-county Dayton Region."
+              },
+              {
+                "label": "Related",
+                "text": "AFCEA Dayton-Wright (N-03) convenes the C4ISR and intelligence community."
+              }
+            ],
+            "sources": [
+              { "title": "DaytonDefense", "publisher": "DaytonDefense", "url": "https://daytondefense.wildapricot.org", "accessed": "2026-12-02" },
+              { "title": "Western Ohio region", "publisher": "JobsOhio", "url": "https://www.jobsohio.com/why-ohio/explore-our-regions/western", "accessed": "2026-12-02" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "springfield",
+      "label": "SPRINGFIELD-BECKLEY ANGB",
+      "lat": 39.8474,
+      "lon": -83.8431,
+      "members": [
+        {
+          "id": "w178",
+          "name": "178th Wing",
+          "sub": "SPRINGFIELD ANG",
+          "type": "guard",
+          "dossier": {
+            "ref": "G-01",
+            "title": "178th Wing — Springfield-Beckley ANG Base",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Mission [D]",
+                "text": "\"Ready units to conduct intelligence, surveillance, reconnaissance and operational support.\" Remotely operates the MQ-9 Reaper. 926 personnel assigned at Springfield ANGB; 1,262 with geographically separated units."
+              },
+              {
+                "label": "Structure [D]",
+                "text": "Operations, ISR, Mission Support and Medical groups. The <b>178th ISR Group</b> comprises the 124th, 125th, 126th and 127th Intelligence Squadrons."
+              },
+              {
+                "label": "NASIC bridge [D]",
+                "text": "The wing's fact sheet says the ISR Group <b>partners with NASIC</b>, and that the 126th IS supports NASIC on foreign space threats and capabilities."
+              },
+              {
+                "label": "Cincinnati reach [D]",
+                "text": "The 123rd Air Control Squadron at Blue Ash ANGS is a 178th Wing unit (G-02): command and control, not intelligence."
+              },
+              {
+                "label": "Partnerships [D]",
+                "text": "A March 2025 release cites work with NGA, AFRL and the Ohio Department of Transportation's UAS Center, and counter-UAS testing during exercise Advanced Wrath."
+              }
+            ],
+            "sources": [
+              { "title": "178th Wing fact sheet", "publisher": "178th Wing", "url": "https://www.178wing.ang.af.mil/About-Us/Fact-Sheets/Article/1234575/178th-wing-fact-sheet/", "accessed": "2026-12-02" },
+              { "title": "178th Wing (Ohio Air National Guard)", "publisher": "Ohio National Guard", "url": "https://ong.ohio.gov/ohang/178TH/index.html", "accessed": "2026-12-02" },
+              { "title": "178th Wing showcases Agile Combat Employment during Exercise Advanced Wrath 25", "publisher": "DVIDS (178th Wing)", "url": "https://www.dvidshub.net/news/493243/178th-wing-showcases-agile-combat-employment-during-exercise-advanced-wrath-25", "published": "2025-03-19", "accessed": "2026-12-02" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "wpafb",
+      "label": "WRIGHT-PATTERSON AFB",
+      "lat": 39.7956,
+      "lon": -84.07395,
+      "members": [
+        {
+          "id": "nasic",
+          "name": "NASIC",
+          "sub": "AREA A · WPAFB",
+          "type": "anchor",
+          "dossier": {
+            "ref": "A-01",
+            "title": "NASIC — National Air & Space Intelligence Center",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Mission [D]",
+                "text": "The Air Force's service intelligence center and DoD's primary source for foreign air and space threats. Discovers and characterizes air, space, missile and cyber threats and produces engineering-level scientific and technical intelligence."
+              },
+              {
+                "label": "Status [D]",
+                "text": "A field operating agency headquartered at Wright-Patterson, reporting to the Air Force Deputy Chief of Staff for ISR and Cyber Effects Operations. Its organizational lineage dates to 1961."
+              },
+              {
+                "label": "Contract support [D]",
+                "text": "Two multiple-award IDIQs carry its analytic support: <b>NOVASTAR</b> (2022, $4.797B ceiling, five awardees, 119 orders and $562.4M obligated so far) and <b>ASTRA</b> (2026, $866M, four awardees, $20,000 obligated). Both were awarded by AFLCMC with NASIC funding."
+              },
+              {
+                "label": "Financial intelligence [D]",
+                "text": "The fact sheet's mission covers air, space, missile and cyber threats and names no economic or financial-intelligence mission. DoD's recorded crypto-analytics purchases were made elsewhere (Contracts, digital-asset panel)."
+              }
+            ],
+            "sources": [
+              { "title": "National Air and Space Intelligence Center fact sheet", "publisher": "NASIC", "url": "https://www.nasic.af.mil/About-Us/Fact-Sheets/Display/Article/611841/national-air-and-space-intelligence-center/", "accessed": "2026-12-02" },
+              { "title": "Fact sheets (mission summary and heritage)", "publisher": "NASIC", "url": "https://www.nasic.af.mil/About-Us/Fact-Sheets/", "accessed": "2026-12-02" },
+              { "title": "NOVASTAR IDIQ (Radiance award, FA8604-22-D-B008)", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700", "accessed": "2026-12-02" },
+              { "title": "ASTRA IDIQ (Riverside award, FA8604-26-D-B005)", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB005_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "nsic",
+          "name": "NSIC (USSF)",
+          "sub": "AREA A",
+          "type": "anchor",
+          "dossier": {
+            "ref": "A-02",
+            "title": "National Space Intelligence Center",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Mission [D]",
+                "text": "Space Force intelligence center for foreign space and counterspace capabilities. Activated 24 Jun 2022; headquartered and co-located with NASIC at Wright-Patterson."
+              },
+              {
+                "label": "Units [D]",
+                "text": "Four units: the 1st, 2nd, 3rd and 4th Intelligence Analysis Squadrons. Now a field operating agency of the Space Force."
+              }
+            ],
+            "sources": [
+              { "title": "National Space Intelligence Center fact sheet", "publisher": "U.S. Space Force", "url": "https://www.spaceforce.mil/About-Us/Fact-Sheets/Fact-Sheet-Display/Article/3820323/national-space-intelligence-center/", "accessed": "2026-12-02" },
+              { "title": "Space Force intel ops floor / Space Intelligence Production Cell", "publisher": "Air & Space Forces Magazine", "url": "https://www.airandspaceforces.com/space-force-intel-ops-floor-cell", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "afrl",
+          "name": "AFRL HQ",
+          "sub": "AREA B",
+          "type": "anchor",
+          "verify": "vq-afrl",
+          "dossier": {
+            "ref": "A-03",
+            "title": "Air Force Research Laboratory",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Mission [D]",
+                "text": "The Department of the Air Force's research laboratory, headquartered at Wright-Patterson. Its fact sheet (current as of Oct 2021) gives about 11,500 military, civilian and contractor personnel and a $7 billion portfolio."
+              },
+              {
+                "label": "Structure [D]",
+                "text": "<b>Redesigned in April 2026</b> into seven organizations: the Foundational Technology, Air Warfare, Space Warfare, and Information & Spectrum Warfare directorates, a Technology Transition Office, a Systems Technology Office and the 711th Human Performance Wing. The announcement does not say where each element sits (Watchlist vq-afrl)."
+              },
+              {
+                "label": "Partnerships [D]",
+                "text": "A Strategic Partnering Directorate was set up in 2023 as a one-stop shop for more than 2,250 active partnership agreements; the 2026 redesign lists strategic partners under the Technology Transition Office."
+              },
+              {
+                "label": "Information Directorate [D]",
+                "text": "AFRL's information and cyber S&T directorate is at the Rome Research Site in Rome, NY, not at Wright-Patterson."
+              },
+              {
+                "label": "Correction",
+                "text": "Until December 2026 this card listed the Aerospace Systems, Sensors and Materials & Manufacturing directorates at Wright-Patterson. The April 2026 redesign replaced that structure."
+              }
+            ],
+            "sources": [
+              { "title": "Air Force Research Laboratory fact sheet (current as of Oct 2021)", "publisher": "U.S. Air Force", "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104463/air-force-research-laboratory/", "accessed": "2026-12-02" },
+              { "title": "AFRL redesigns for strategic advantage", "publisher": "Air Force Research Laboratory", "url": "https://afresearchlab.com/?p=28781", "published": "2026-04-27", "accessed": "2026-12-02" },
+              { "title": "About AFRL", "publisher": "Air Force Research Laboratory", "url": "https://afresearchlab.com/about/", "accessed": "2026-12-02" },
+              { "title": "AFRL establishes one-stop shop for partnerships", "publisher": "DVIDS", "url": "https://www.dvidshub.net/news/446217/afrl-establishes-one-stop-shop-partnerships", "published": "2023-06-05", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "aflcmc",
+          "name": "AFLCMC",
+          "sub": "ACQUISITION · AFMC HQ",
+          "type": "anchor",
+          "dossier": {
+            "ref": "A-04",
+            "title": "AFMC HQ + Life Cycle Management Center",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Buying office [D]",
+                "text": "AFLCMC's contracting office FA8604 (AFLCMC/PZI) awarded both NASIC analytic-support IDIQs, NOVASTAR and ASTRA. AFLCMC program directorates, such as Propulsion and Big Safari (WI), fund much of the local contractor work on this map."
+              },
+              {
+                "label": "Scale claim [D]",
+                "text": "The Dayton Development Coalition, as paraphrased by WYSO in 2024, puts the budget portfolio managed at the base above $300B. That is portfolio managed, not money spent locally."
+              }
+            ],
+            "sources": [
+              { "title": "NOVASTAR IDIQ (Radiance award, FA8604-22-D-B008)", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700", "accessed": "2026-12-02" },
+              { "title": "HII awarded contract to support AFLCMC's Propulsion Directorate", "publisher": "HII", "url": "https://hii.com/news/hii-is-awarded-contract-to-support-air-force-life-cycle-management-centers-propulsion-directorate/", "published": "2024-12-05", "accessed": "2026-12-02" },
+              { "title": "In just over 20 years, Wright-Patt's workforce doubled to a whopping 38,000", "publisher": "WYSO", "url": "https://www.wyso.org/news/2024-08-13/in-just-over-20-years-wright-patts-workforce-doubled-to-a-whopping-38-000", "published": "2024-08-13", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "afit",
+          "name": "AFIT",
+          "sub": "AREA B",
+          "type": "anchor",
+          "dossier": {
+            "ref": "A-05",
+            "title": "Air Force Institute of Technology",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Mission [D]",
+                "text": "Graduate school of engineering and management for the Department of the Air Force, plus professional continuing education for the acquisition workforce."
+              },
+              {
+                "label": "Students [D]",
+                "text": "Serves U.S. military (all branches), DoD civilians, DoD contractors, critical-infrastructure employees and sponsored international officers."
+              }
+            ],
+            "sources": [
+              { "title": "Air Force Institute of Technology", "publisher": "AFIT", "url": "https://www.afit.edu/", "accessed": "2026-12-02" },
+              { "title": "Admissions", "publisher": "AFIT", "url": "https://www.afit.edu/admissions/", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "w655",
+          "name": "655th ISR Wing",
+          "sub": "AFRC · WPAFB",
+          "type": "reserve",
+          "verify": "vq-655",
+          "dossier": {
+            "ref": "R-01",
+            "title": "655th ISR Wing (Air Force Reserve)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Mission [D]",
+                "text": "Air Force Reserve Command's only ISR wing, established 20 Sep 2018 and headquartered at Wright-Patterson. Provides ISR capabilities for Air Combat Command, NASIC and AFMC."
+              },
+              {
+                "label": "Scale [D]",
+                "text": "More than 1,100 personnel under 10th Air Force: two groups (655th ISRG at Wright-Patterson, 755th ISRG at JB Langley-Eustis) and 14 squadrons in seven states."
+              },
+              {
+                "label": "At Wright-Patterson [D]",
+                "text": "<b>14th IS</b> (acquisition intelligence; an active-duty partnership with AFLCMC's 21st IS) and <b>64th IS</b> (HUMINT; supports NASIC's Global Exploitation Group). The 71st IS (GEOINT/MASINT) supports NASIC's Geospatial & Signatures Intelligence Group from Fort Meade, MD."
+              },
+              {
+                "label": "Significance [I]",
+                "text": "The 14th IS is the corridor's only published acquisition-intelligence mission; the 64th IS is the wing's direct NASIC tie."
+              },
+              {
+                "label": "Component note [D]",
+                "text": "Reserve, not Guard: no state mission; reports through 10th Air Force and AFRC."
+              }
+            ],
+            "sources": [
+              { "title": "655th Intelligence, Surveillance and Reconnaissance Wing", "publisher": "Air Force Reserve Command", "url": "https://www.afrc.af.mil/Units/655isrw/", "accessed": "2026-12-02" },
+              { "title": "655th ISRW", "publisher": "445th Airlift Wing", "url": "https://www.445aw.afrc.af.mil/655th-ISRW/", "accessed": "2026-07", "note": "unreachable when rechecked 2026-12-02" },
+              { "title": "655th ISRG", "publisher": "445th Airlift Wing", "url": "https://www.445aw.afrc.af.mil/655th-ISRW/655th-ISRG/", "accessed": "2026-07", "note": "unreachable when rechecked 2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "abw",
+          "name": "88th ABW",
+          "sub": "HOST WING",
+          "type": "anchor",
+          "dossier": {
+            "ref": "A-06",
+            "title": "88th Air Base Wing",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Host wing providing installation and base operating support. Wright-Patterson is Ohio's largest single-site employer."
+              },
+              {
+                "label": "Workforce [D]",
+                "text": "About 38,000 people work inside the fence, up from about 19,000 in 2002."
+              }
+            ],
+            "sources": [
+              { "title": "88 ABW stands as 'dirty work wing' for Wright-Patt's critical missions", "publisher": "DVIDS (88th ABW)", "url": "https://www.dvidshub.net/news/442668/88-abw-stands-dirty-work-wing-wright-patts-critical-missions-sarah-amato", "published": "2023-04-15", "accessed": "2026-12-02" },
+              { "title": "In just over 20 years, Wright-Patt's workforce doubled to a whopping 38,000", "publisher": "WYSO", "url": "https://www.wyso.org/news/2024-08-13/in-just-over-20-years-wright-patts-workforce-doubled-to-a-whopping-38-000", "published": "2024-08-13", "accessed": "2026-12-02" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "beavercreek",
+      "label": "BEAVERCREEK / FAIRBORN RING",
+      "lat": 39.7686,
+      "lon": -84.0683,
+      "members": [
+        {
+          "id": "riv",
+          "name": "Riverside Research",
+          "sub": "BEAVERCREEK",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-01",
+            "title": "Riverside Research",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Nonprofit research institute: GEOINT, MASINT and AI/ML work for the intelligence community. Has supported NASIC since 2009, per its 2015 release."
+              },
+              {
+                "label": "NASIC contracts [D]",
+                "text": "Single-award NASIC A&AS contracts in 2015 ($49M, teamed with Deloitte and UDRI), 2017 ($99M) and 2022 ($200M). One of four awardees on the 2026 <b>ASTRA</b> IDIQ (FA8604-26-D-B005)."
+              },
+              {
+                "label": "Location [D]",
+                "text": "2640 Hibiscus Way, Beavercreek; used as this ring's map anchor."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$2.6M in DoD obligations performed in Greene or Montgomery County since Oct 2023, against $284.9M nationwide (Contracts, visibility panel)."
+              },
+              {
+                "label": "Correction",
+                "text": "Until December 2026 this card called Riverside NASIC's A&AS incumbent of 20+ years. Its own releases support \"since 2009\"."
+              }
+            ],
+            "sources": [
+              { "title": "Riverside Research awarded $49 million NASIC contract", "publisher": "Riverside Research", "url": "https://riversideresearch.org/insights/riverside-research-awarded-49-million-nasic-contract", "published": "2015-01-26", "accessed": "2026-12-02" },
+              { "title": "Riverside Research awarded $99M NASIC contract", "publisher": "PR Newswire (Riverside Research)", "url": "https://prnewswire.com/news-releases/riverside-research-awarded-99m-nasic-contract-300562784.html", "published": "2017-11-28", "accessed": "2026-12-02" },
+              { "title": "Riverside Research wins 5-year, $200M NASIC contract", "publisher": "Riverside Research", "url": "https://riversideresearch.org/insights/riverside-research-wins-5-year-200m-nasic-contract", "published": "2022-09-12", "accessed": "2026-12-02" },
+              { "title": "Locations", "publisher": "Riverside Research", "url": "https://www.riversideresearch.org/locations", "accessed": "2026-12-02" },
+              { "title": "ASTRA IDIQ, FA8604-26-D-B005", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB005_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "apogee",
+          "name": "Apogee Engineering",
+          "sub": "BEAVERCREEK · DAYTON",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-02",
+            "title": "Apogee Engineering",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Engineering and program-analysis firm with Beavercreek and Dayton offices (2021)."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "One of four awardees on NASIC's 2026 <b>ASTRA</b> advisory-and-assistance IDIQ (FA8604-26-D-B003)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$5,000 in DoD obligations performed in the two counties since Oct 2023, against $134.3M nationwide."
+              }
+            ],
+            "sources": [
+              { "title": "Apogee Engineering increasing Ohio workforce and expanding infrastructure", "publisher": "PR Newswire (Apogee Engineering)", "url": "https://prnewswire.com/news-releases/apogee-engineering-increasing-ohio-workforce-and-expanding-infrastructure-301389144.html", "published": "2021-09-30", "accessed": "2026-12-02" },
+              { "title": "ASTRA IDIQ, FA8604-26-D-B003", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB003_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "kbr",
+          "name": "KBR Wyle",
+          "sub": "DAYTON PRESENCE",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-03",
+            "title": "KBR (KBR Wyle Services)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "KBR's government-services arm; engineering and cybersecurity work at Wright-Patterson (2019)."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>ASTRA</b> awardee (FA8604-26-D-B009). KBR is also the mentor partner in Xandar LLC, a NOVASTAR awardee (C-19)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$195.4M in DoD obligations performed in the two counties since Oct 2023, 6% of $3.18B nationwide."
+              },
+              {
+                "label": "Nearby lineage, not KBR's [D]",
+                "text": "Dayton-headquartered MacAulay-Brown (about 1,500 staff; cyber, cloud, R&D, lab and IT services) was acquired by Alion Science and Technology, a Veritas Capital company, on 22 Aug 2018. HII bought Alion for $1.65B, closing 19 Aug 2021. To trace that lineage, follow <b>HII Mission Technologies</b> (C-21), not KBR."
+              }
+            ],
+            "sources": [
+              { "title": "KBRwyle awards: $95.7M for cybersecurity and engineering", "publisher": "KBR", "url": "https://www.kbr.com/en-au/node/6201", "published": "2019-03-25", "accessed": "2026-12-02" },
+              { "title": "ASTRA IDIQ, FA8604-26-D-B009", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB009_9700", "accessed": "2026-12-02" },
+              { "title": "Alion completes acquisition of MacAulay-Brown", "publisher": "Veritas Capital", "url": "https://veritascapital.com/?p=260", "published": "2018-08", "accessed": "2026-12-02" },
+              { "title": "Alion Science inks deal for Macaulay-Brown", "publisher": "Washington Technology", "url": "https://www.washingtontechnology.com/2018/08/alion-science-inks-deal-for-macaulay-brown/349228/", "published": "2018-08-02", "accessed": "2026-12-02" },
+              { "title": "HII Form 8-K (Alion acquisition completed)", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1501585/000119312521252026/d57236d8k.htm", "published": "2021-08-20", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "spa",
+          "name": "SPA",
+          "sub": "NO LOCAL OFFICE PUBLISHED",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-04",
+            "title": "Systems Planning & Analysis",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Analytic services firm headquartered in Alexandria, VA."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>ASTRA</b> awardee (FA8604-26-D-B006)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "No Dayton-area office is published. $5,000 in DoD obligations performed in the two counties since Oct 2023, against $1.04B nationwide."
+              }
+            ],
+            "sources": [
+              { "title": "SPA announces strategic expansion of global headquarters in Alexandria", "publisher": "Systems Planning & Analysis", "url": "https://spa.com/?p=998", "published": "2025-09-11", "accessed": "2026-12-02" },
+              { "title": "ASTRA IDIQ, FA8604-26-D-B006", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860426DB006_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "alt",
+          "name": "Altamira",
+          "sub": "FAIRBORN",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-05",
+            "title": "Altamira Technologies",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Data analytics and engineering for national-security customers."
+              },
+              {
+                "label": "Location [D]",
+                "text": "2850 Presidential Dr, Suite 200, Fairborn, OH 45324."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>NOVASTAR</b> awardee (FA8604-22-D-B005): 28 orders and $163.9M obligated since 2022."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$138.0M in DoD obligations performed in the two counties since Oct 2023, 72% of its $191.6M nationwide."
+              }
+            ],
+            "sources": [
+              { "title": "Locations", "publisher": "Altamira Technologies", "url": "https://www.altamiracorp.com/?p=532", "accessed": "2026-12-02" },
+              { "title": "Altamira expands Fairborn, Ohio office to support defense work", "publisher": "ExecutiveBiz", "url": "https://executivebiz.com/2018/09/altamira-expands-fairborn-ohio-office-to-support-defense-work-ted-davies-comments", "published": "2018-09-13", "accessed": "2026-12-02" },
+              { "title": "NOVASTAR IDIQ, FA8604-22-D-B005", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB005_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "radiance",
+          "name": "Radiance",
+          "sub": "BEAVERCREEK · WPAFB",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-16",
+            "title": "Radiance Technologies",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Defense technology firm: intelligence, cyber, directed energy, AI/ML, hypersonics and space."
+              },
+              {
+                "label": "Location [D]",
+                "text": "A Dayton-area office and a Wright-Patterson project office; it opened its Beavercreek location in 2016."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>NOVASTAR</b> awardee (FA8604-22-D-B008): 38 orders and $174.4M obligated, the most of the five awardees. Earlier held NASIC's ATEP II IDIQ (2014)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$154.4M in DoD obligations performed in the two counties since Oct 2023, all Air Force; local NASIC-funded orders include integrated C4ISR analytic support."
+              }
+            ],
+            "sources": [
+              { "title": "Radiance Technologies", "publisher": "Radiance Technologies", "url": "https://www.radiancetech.com", "accessed": "2026-12-02" },
+              { "title": "Locations", "publisher": "Radiance Technologies", "url": "https://www.radiancetech.com/locations", "accessed": "2026-12-02" },
+              { "title": "Radiance Technologies opens new location in Ohio", "publisher": "Radiance Technologies", "url": "https://www.radiancetech.com/radiance-technologies-opens-new-location-in-ohio/", "published": "2016-11-03", "accessed": "2026-12-02" },
+              { "title": "NASIC picks Radiance for $960 million Advanced Technical Exploitation Program II", "publisher": "Radiance Technologies", "url": "https://www.radiancetech.com/nasic-picks-radiance-for-960-million-advanced-technical-exploitation-program-ii/", "published": "2014-10-06", "accessed": "2026-12-02" },
+              { "title": "NOVASTAR IDIQ, FA8604-22-D-B008", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB008_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "mtsi",
+          "name": "MTSI",
+          "sub": "BEAVERCREEK",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-17",
+            "title": "Modern Technology Solutions, Inc. (MTSI)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Employee-owned defense engineering company: systems engineering, C5ISR, missile defense, model-based systems engineering."
+              },
+              {
+                "label": "Location [D]",
+                "text": "3837 Colonel Glenn Hwy, Beavercreek, OH 45431."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>NOVASTAR</b> awardee (FA8604-22-D-B007): 21 orders and $104.5M obligated. Local NASIC-funded orders include threat-weapons modeling and simulation, and competition-vulnerability and missile-defeat analysis."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$117.7M in DoD obligations performed in the two counties since Oct 2023."
+              }
+            ],
+            "sources": [
+              { "title": "MTSI", "publisher": "MTSI", "url": "https://www.mtsi-va.com", "accessed": "2026-12-02" },
+              { "title": "Contact us", "publisher": "MTSI", "url": "https://www.mtsi-va.com/contact/", "accessed": "2026-12-02" },
+              { "title": "NOVASTAR IDIQ, FA8604-22-D-B007", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB007_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "epsilon",
+          "name": "Epsilon C5I",
+          "sub": "BEAVERCREEK",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-18",
+            "title": "Epsilon C5I",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Subsidiary of Epsilon Systems Solutions: software life-cycle and systems engineering, cybersecurity and C5ISR work."
+              },
+              {
+                "label": "Location [D]",
+                "text": "2681 Commons Blvd, Beavercreek, OH 45431."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>NOVASTAR</b> awardee (FA8604-22-D-B006): 17 orders and $67.7M obligated."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$63.4M in DoD obligations performed in the two counties since Oct 2023."
+              }
+            ],
+            "sources": [
+              { "title": "Epsilon C5I: about", "publisher": "Epsilon Systems Solutions", "url": "https://www.epsilonsystems.com/epsilon-c5i/about", "accessed": "2026-12-02" },
+              { "title": "Epsilon C5I wins NOVASTAR", "publisher": "Intelligence Community News", "url": "https://intelligencecommunitynews.com/epsilon-c5i-wins-novastar/", "published": "2022-08-31", "accessed": "2026-12-02" },
+              { "title": "NOVASTAR IDIQ, FA8604-22-D-B006", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB006_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "xandar",
+          "name": "Xandar",
+          "sub": "KBR–NASK JV",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-19",
+            "title": "Xandar LLC",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Joint venture of KBR (mentor) and NASK (protégé) that maintains hardware, software and architectures for scientific and technical intelligence."
+              },
+              {
+                "label": "NASIC [D]",
+                "text": "<b>NOVASTAR</b> awardee (FA8604-22-D-B009): 15 orders and $51.8M obligated."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "No Dayton-area office is published; the 2022 award lists Fairfax, VA. $49.8M of its DoD work since Oct 2023 was performed in the two counties."
+              }
+            ],
+            "sources": [
+              { "title": "KBR-NASK JV lands $4B NASIC contract", "publisher": "Wash100 (GovCon Wire)", "url": "https://www.wash100.com/news/kbr-nask-jv-lands-4b-nasic-contract-for-randd-technical-intelligence-production/", "published": "2022-09-01", "accessed": "2026-12-02" },
+              { "title": "NOVASTAR IDIQ, FA8604-22-D-B009", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_IDV_FA860422DB009_9700", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "booz",
+          "name": "Booz Allen",
+          "sub": "BEAVERCREEK HUB",
+          "type": "intel",
+          "verify": "vq-booz",
+          "dossier": {
+            "ref": "C-06",
+            "title": "Booz Allen Hamilton",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "National consulting and technology prime; one of 13 firms NGA selected for its Luno B GEOINT program (January 2025)."
+              },
+              {
+                "label": "Dayton area [D]",
+                "text": "Announced a Beavercreek digital hub in 2019. $100.4M in DoD obligations performed in the two counties since Oct 2023: Air Force engineering, survivability and security work, with nothing on digital assets (Watchlist vq-booz)."
+              }
+            ],
+            "sources": [
+              { "title": "Booz Allen to create new digital hub in Dayton, Ohio area", "publisher": "Consulting.us", "url": "https://www.consulting.us/news/2042/booz-allen-to-create-new-digital-hub-in-dayton-ohio-area", "published": "2019-04-03", "accessed": "2026-12-02" },
+              { "title": "NGA selects 13 companies for Luno B program for GEOINT data", "publisher": "Via Satellite", "url": "https://satellitetoday.com/government-military/2025/01/15/nga-selects-13-companies-for-luno-b-program-for-geoint-data", "published": "2025-01-15", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "del",
+          "name": "Deloitte",
+          "sub": "DAYTON",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-07",
+            "title": "Deloitte",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Named teammate on Riverside Research's 2015 NASIC A&AS award."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "Deloitte Consulting: $63.3M in DoD obligations performed in the two counties since Oct 2023."
+              }
+            ],
+            "sources": [
+              { "title": "Riverside Research awarded $49 million NASIC contract", "publisher": "Riverside Research", "url": "https://riversideresearch.org/insights/riverside-research-awarded-49-million-nasic-contract", "published": "2015-01-26", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "decibel",
+          "name": "deciBel Research",
+          "sub": "DAYTON · NASIC SUPPORT",
+          "type": "intel",
+          "dossier": {
+            "ref": "C-08a",
+            "title": "deciBel Research",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Engineering firm whose Dayton office supports DIA and NASIC (2020)."
+              },
+              {
+                "label": "Significance [I]",
+                "text": "One of several small firms in NASIC's support base alongside the primes."
+              }
+            ],
+            "sources": [
+              { "title": "deciBel Research expands Dayton operations", "publisher": "deciBel Research", "url": "https://decibelresearch.com/decibel-research-expands-dayton-operations/", "published": "2020-06-01", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "nask",
+          "name": "NASK",
+          "sub": "XANDAR JV PARTNER",
+          "type": "intel",
+          "verify": "vq-recheck",
+          "dossier": {
+            "ref": "C-08b",
+            "title": "NASK (n-ask, Inc.)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Protégé partner, with KBR, in Xandar LLC, a NOVASTAR awardee for NASIC scientific and technical intelligence support (C-19)."
+              },
+              {
+                "label": "Location [V]",
+                "text": "Reported as the first tenant of Beavercreek's \"Project Kona\" building off Colonel Glenn Hwy. Not re-confirmed in December 2026 (Watchlist vq-recheck)."
+              }
+            ],
+            "sources": [
+              { "title": "KBR-NASK JV lands $4B NASIC contract", "publisher": "Wash100 (GovCon Wire)", "url": "https://www.wash100.com/news/kbr-nask-jv-lands-4b-nasic-contract-for-randd-technical-intelligence-production/", "published": "2022-09-01", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "jft",
+          "name": "J.F. Taylor",
+          "sub": "DAYTON AREA [V]",
+          "type": "intel",
+          "verify": "vq-recheck",
+          "dossier": {
+            "ref": "C-08c",
+            "title": "J.F. Taylor",
+            "grade": "V",
+            "rows": [
+              {
+                "label": "Role [V]",
+                "text": "Reported, in job postings only, to do model-based systems engineering for NASIC in Dayton (Watchlist vq-recheck)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$1.0M in DoD obligations performed in the two counties since Oct 2023."
+              }
+            ],
+            "sources": [
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "ars",
+          "name": "Applied Research Solutions",
+          "sub": "BEAVERCREEK",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-20",
+            "title": "Applied Research Solutions (ARS)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Supplies cleared personnel and subject-matter experts to national-security customers."
+              },
+              {
+                "label": "Location [D]",
+                "text": "51 Plum St, Suite 240, Beavercreek, OH 45440."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$355.2M in DoD obligations performed in the two counties since Oct 2023, the <b>second-largest</b> total. Most of it is AFLCMC engineering, professional and administrative support (EPASS) for directorate HN; a 2025 EPASS order is valued at $1.22B over five years."
+              }
+            ],
+            "sources": [
+              { "title": "Applied Research Solutions", "publisher": "Applied Research Solutions", "url": "https://www.appliedres.com/", "accessed": "2026-12-02" },
+              { "title": "AFLCMC/HN announces ARS awardee, COLSA significant sub", "publisher": "COLSA", "url": "https://colsa.com/aflcmc-hn/", "published": "2025-02-26", "accessed": "2026-12-02" },
+              { "title": "EPASS task order, FA8721-21-F-0002", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA872121F0002_9700_GS00Q14OADS742_4732", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "hii",
+          "name": "HII Mission Technologies",
+          "sub": "DAYTON · NO ADDRESS PUBLISHED",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-21",
+            "title": "HII Mission Technologies",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "HII's Mission Technologies division: cyber, electronic warfare, space and other mission solutions."
+              },
+              {
+                "label": "Dayton area [D]",
+                "text": "A Dayton team supports AFLCMC's Propulsion Directorate (2024 task order) and AFIT autonomy and navigation research at Wright-Patterson."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$221.7M in DoD obligations performed in the two counties since Oct 2023; the largest is a $99.4M Air Force research-and-analysis order (2024–2029)."
+              },
+              {
+                "label": "Lineage [D]",
+                "text": "HII acquired Alion in 2021, three years after Alion bought Dayton-headquartered MacAulay-Brown (see C-03)."
+              }
+            ],
+            "sources": [
+              { "title": "HII to continue supporting the evolution of autonomy and navigation technology", "publisher": "HII", "url": "https://www.hii.com/news/hii-to-continue-supporting-the-evolution-of-autonomy-and-navigation-technology-for-u-s-defense", "published": "2024-10-03", "accessed": "2026-12-02" },
+              { "title": "HII awarded contract to support AFLCMC's Propulsion Directorate", "publisher": "HII", "url": "https://hii.com/news/hii-is-awarded-contract-to-support-air-force-life-cycle-management-centers-propulsion-directorate/", "published": "2024-12-05", "accessed": "2026-12-02" },
+              { "title": "Research and analysis task order, FA8075-24-F-0043", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA807524F0043_9700_FA807518D0002_9700", "accessed": "2026-12-02" },
+              { "title": "HII Form 8-K (Alion acquisition completed)", "publisher": "SEC EDGAR", "url": "https://www.sec.gov/Archives/edgar/data/1501585/000119312521252026/d57236d8k.htm", "published": "2021-08-20", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "bluehalo",
+          "name": "BlueHalo (AV)",
+          "sub": "NO LOCAL ADDRESS PUBLISHED",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-22",
+            "title": "BlueHalo (AeroVironment)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Space, directed-energy, cyber and mission-services firm; a wholly owned subsidiary of AeroVironment (AV) since May 2025."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$264.0M in DoD obligations performed in the two counties since Oct 2023, under two entity names and almost all Air Force: airmen-readiness research, laser eye protection (FLAPS) and electromagnetic-spectrum materials orders."
+              },
+              {
+                "label": "Location [D]",
+                "text": "No BlueHalo office address is published. AV announced Beavercreek and Xenia production sites in June 2026."
+              }
+            ],
+            "sources": [
+              { "title": "AeroVironment and BlueHalo complete transaction", "publisher": "AeroVironment", "url": "https://avinc.com/resources/press-releases/view/aerovironment-and-bluehalo-complete-transaction-creating-a-global-defense-technology", "published": "2025-05-01", "accessed": "2026-12-02" },
+              { "title": "AV to expand advanced production capabilities in Dayton area", "publisher": "AeroVironment", "url": "https://www.avinc.com/2026/06/02/av-to-expand-advanced-production-capabilities-in-dayton-area/", "published": "2026-06-02", "accessed": "2026-12-02" },
+              { "title": "Airmen Improved Readiness, FA2384-23-C-0006", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA238423C0006_9700_-NONE-_-NONE-", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "colsa",
+          "name": "COLSA",
+          "sub": "NO LOCAL ADDRESS PUBLISHED",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-23",
+            "title": "COLSA Corporation",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Huntsville-based technology and services firm for defense, space and intelligence customers."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$133.1M in DoD obligations performed in the two counties since Oct 2023, on one Air Force engineering, professional and administrative support order (FA8622-25-F-B006). Also a significant subcontractor to ARS on AFLCMC/HN's EPASS order (2025)."
+              }
+            ],
+            "sources": [
+              { "title": "COLSA", "publisher": "COLSA", "url": "https://www.colsa.com", "accessed": "2026-12-02" },
+              { "title": "AFLCMC/HN announces ARS awardee, COLSA significant sub", "publisher": "COLSA", "url": "https://colsa.com/aflcmc-hn/", "published": "2025-02-26", "accessed": "2026-12-02" },
+              { "title": "SCAT 1 EPASS order, FA8622-25-F-B006", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA862225FB006_9700_GS00Q14OADS705_4732", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "arctos",
+          "name": "ARCTOS",
+          "sub": "DAYTON AREA · DCS CORP",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-24",
+            "title": "ARCTOS Technology Solutions",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Applied research and engineering (propulsion, materials, sensors, flight safety); acquired by DCS Corp in March 2026. The Air Force accounted for 97% of its unclassified prime revenue."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$104.1M in DoD obligations performed in the two counties since Oct 2023; the largest is an AFRL structural-technologies R&D contract running to 2031 (FA8650-22-C-5292)."
+              }
+            ],
+            "sources": [
+              { "title": "ARCTOS Technology Solutions", "publisher": "ARCTOS", "url": "https://arctos-us.com", "accessed": "2026-12-02" },
+              { "title": "DCS acquires research and development firm", "publisher": "Washington Technology", "url": "https://washingtontechnology.com/companies/2026/03/dcs-acquires-research-and-development-firm/411960", "published": "2026-03-06", "accessed": "2026-12-02" },
+              { "title": "Structural technologies R&D, FA8650-22-C-5292", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA865022C5292_9700_-NONE-_-NONE-", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "fti",
+          "name": "Frontier Technology",
+          "sub": "CONTRACT RECORD ONLY",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-25",
+            "title": "Frontier Technology Inc.",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Local record [D]",
+                "text": "$82.1M in DoD obligations performed in the two counties since Oct 2023, including Air Force life-cycle decision-support analysis tools (FA8806-19-C-0004) and A-29 program-management support."
+              },
+              {
+                "label": "Note",
+                "text": "The firm's own site could not be matched to this recipient name, so the card describes only the contract record."
+              }
+            ],
+            "sources": [
+              { "title": "Life cycle decision support analysis tools, FA8806-19-C-0004", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA880619C0004_9700_-NONE-_-NONE-", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "arcticom",
+          "name": "Arcticom",
+          "sub": "NO LOCAL ADDRESS PUBLISHED",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-26",
+            "title": "Arcticom, LLC",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Alaska-based communications and IT firm owned by Bering Straits Native Corporation."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$145.1M in DoD obligations performed in the two counties since Oct 2023, for AFLCMC logistics IT: modernization portfolio services, IT-FMO and the FLITES logistics enterprise system."
+              }
+            ],
+            "sources": [
+              { "title": "Our company", "publisher": "Arcticom", "url": "https://arcticom.com/about/our-company/", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "vertex",
+          "name": "Vertex (V2X)",
+          "sub": "NO LOCAL ADDRESS PUBLISHED",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-27",
+            "title": "Vertex Modernization and Sustainment (V2X)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "V2X unit that modernizes and sustains military systems."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$110.1M in DoD obligations performed in the two counties since Oct 2023, mostly task orders labelled Big Safari and AFLCMC/WI."
+              }
+            ],
+            "sources": [
+              { "title": "V2X to modernize and upgrade F-16 cockpits under $425 million award", "publisher": "V2X", "url": "https://investors.gov2x.com/news/news-details/2025/V2X-to-Modernize-and-Upgrade-F-16-Cockpits-Under-425-Million-Award/default.aspx", "published": "2025-12-01", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "snc",
+          "name": "SNC",
+          "sub": "DAYTON MRO",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-10",
+            "title": "Sierra Nevada Corp",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Aircraft integration and maintenance in the Dayton area: four hangars, about 400 employees and $100M invested, with a fifth and sixth hangar planned (September 2026)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$295.2M in DoD obligations performed in the two counties since Oct 2023, the third-largest total."
+              },
+              {
+                "label": "Correction",
+                "text": "Until December 2026 this card gave 7 facilities, ~$220M invested, ~706 local employees and $8.4B revenue. Current reporting supports the figures above, and SNC, a private company, publishes no revenue."
+              }
+            ],
+            "sources": [
+              { "title": "Ohio senator meets defense industry allies at Dayton's fastest-growing...", "publisher": "Springfield News-Sun", "url": "https://www.springfieldnewssun.com/local/more-jobs-for-dayton-ohio-senator-meets-defense-industry-allies-at-dayton-s-fastest-growing/article_a2dfc090-2159-50a3-a61b-22fac375f6f7.html", "published": "2026-09-04", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "wool",
+          "name": "Woolpert",
+          "sub": "DAYTON AREA",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-11",
+            "title": "Woolpert",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Geospatial, architecture and engineering firm with Dayton roots dating to 1911; more than 3,000 employees."
+              },
+              {
+                "label": "Contract [D]",
+                "text": "$49.9M two-year U.S. Army Corps of Engineers contract (March 2026, to March 2028) for I-ATLAS coastal mapping and nautical charting; a non-Air Force customer."
+              },
+              {
+                "label": "Correction",
+                "text": "Until December 2026 this card gave about 2,500 staff (about 200 local); Woolpert's own page now gives 3,000+."
+              }
+            ],
+            "sources": [
+              { "title": "About Woolpert", "publisher": "Woolpert", "url": "https://woolpert.com/about/", "accessed": "2026-12-02" },
+              { "title": "Woolpert to support USACE I-ATLAS coastal mapping and nautical charting under $49.9M contract", "publisher": "PR Newswire (Woolpert)", "url": "https://www.prnewswire.com/news-releases/woolpert-to-support-usace-i-atlas-coastal-mapping-and-nautical-charting-efforts-under-49-9m-contract-302726275.html", "published": "2026-03-26", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "drs",
+          "name": "Leonardo DRS",
+          "sub": "BEAVERCREEK",
+          "type": "eng",
+          "dossier": {
+            "ref": "C-12",
+            "title": "Leonardo DRS Airborne & Intelligence Systems",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "About 60,000 sq ft of office, lab, integration and production space adjacent to Wright-Patterson, with about 100 employees, at 2601 Mission Point Blvd, Beavercreek."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "DRS Advanced ISR LLC: $295.1M in DoD obligations performed in the two counties since Oct 2023, the fourth-largest total."
+              }
+            ],
+            "sources": [
+              { "title": "Beavercreek/Dayton, OH", "publisher": "Leonardo DRS", "url": "https://www.leonardodrs.com/locations/airborne-intelligence-systems-beavercreekdayton-oh/", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "core4ce",
+          "name": "Core4ce (Azimuth)",
+          "sub": "BEAVERCREEK [V]",
+          "type": "eng",
+          "verify": "vq-recheck",
+          "dossier": {
+            "ref": "C-13",
+            "title": "Core4ce (Azimuth)",
+            "grade": "V",
+            "rows": [
+              {
+                "label": "Acquisition [V]",
+                "text": "Core4ce is reported to have acquired Beavercreek's Azimuth Corporation (military electronics and optics) in 2024. Not re-confirmed in December 2026 (Watchlist vq-recheck)."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "Azimuth Corporation: $59.0M in DoD obligations performed in the two counties since Oct 2023."
+              }
+            ],
+            "sources": [
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "plx",
+          "name": "Parallax",
+          "sub": "DAYTON AREA",
+          "type": "eng",
+          "verify": "vq-parallax",
+          "dossier": {
+            "ref": "C-14",
+            "title": "Parallax Advanced Research",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "Nonprofit 501(c)(3) research institute."
+              },
+              {
+                "label": "Programs [D]",
+                "text": "Manages the state-funded Ohio Federal Research Network with Ohio State; holds AFRL's seven-year, $97.5M MATRIX contract, including a $5M GEOINT detection-algorithms project; runs OnRamp Hub: Ohio for the Defense Innovation Unit; supports Ohio's Defense Manufacturing Community."
+              }
+            ],
+            "sources": [
+              { "title": "Parallax Advanced Research", "publisher": "Parallax Advanced Research", "url": "https://parallaxresearch.org", "accessed": "2026-12-02" },
+              { "title": "About us", "publisher": "Parallax Advanced Research", "url": "https://parallaxresearch.org/about-us", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "leidos",
+          "name": "Leidos",
+          "sub": "DAYTON-AREA CONTRACTS",
+          "type": "eng",
+          "verify": "vq-primes",
+          "dossier": {
+            "ref": "C-15a",
+            "title": "Leidos",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "National science, engineering and IT prime."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$32.3M in DoD obligations performed in the two counties since Oct 2023. The largest award there is a $43.2M Navy research-support order (N6264522F0042)."
+              }
+            ],
+            "sources": [
+              { "title": "Company", "publisher": "Leidos", "url": "https://www.leidos.com/company", "accessed": "2026-12-02" },
+              { "title": "Research support order, N62645-22-F-0042", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_N6264522F0042_9700_GS00Q14OADU420_4732", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "caci",
+          "name": "CACI",
+          "sub": "DAYTON-AREA CONTRACTS",
+          "type": "eng",
+          "verify": "vq-primes",
+          "dossier": {
+            "ref": "C-15b",
+            "title": "CACI",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "National prime. Locally it does systems integration and agile development for DEAMS, the Air Force's financial-management system."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "$106.0M in DoD obligations performed in the two counties since Oct 2023, nearly all on the DEAMS award (FA877021FB002)."
+              }
+            ],
+            "sources": [
+              { "title": "DEAMS system integration and agile development, FA8770-21-F-B002", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/award/CONT_AWD_FA877021FB002_9700_W52P1J18DA138_9700", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "gdit",
+          "name": "GDIT",
+          "sub": "DAYTON-AREA CONTRACTS · THIN",
+          "type": "eng",
+          "verify": "vq-primes",
+          "dossier": {
+            "ref": "C-15c",
+            "title": "GDIT (General Dynamics IT)",
+            "grade": "D",
+            "rows": [
+              {
+                "label": "Role [D]",
+                "text": "General Dynamics' national IT services business."
+              },
+              {
+                "label": "Local record [D]",
+                "text": "<b>Thin.</b> About $0 in DoD obligations performed in the two counties since Oct 2023. Its only awards there are AFRL-era contracts from 2004 and 2007 and a 2021 Navy order."
+              }
+            ],
+            "sources": [
+              { "title": "About GDIT", "publisher": "GDIT", "url": "https://www.gdit.com/about-gdit/", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        },
+        {
+          "id": "peraton",
+          "name": "Peraton",
+          "sub": "DAYTON PRESENCE [V]",
+          "type": "eng",
+          "verify": "vq-primes",
+          "dossier": {
+            "ref": "C-15d",
+            "title": "Peraton",
+            "grade": "V",
+            "rows": [
+              {
+                "label": "Role",
+                "text": "National IT and mission prime. A Dayton-area presence is reported [V]."
+              },
+              {
+                "label": "Contract record [D]",
+                "text": "<b>Not documented.</b> No DoD contract performed in the two counties since Oct 2023; its only award there is a $10,877 VA equipment-relocation order (2025). Its own site lists no Dayton office."
+              }
+            ],
+            "sources": [
+              { "title": "About Peraton", "publisher": "Peraton", "url": "https://www.peraton.com/about/", "accessed": "2026-12-02" },
+              { "title": "DoD contracts performed in Greene or Montgomery County, OH, Oct 2023 – Dec 2026", "publisher": "USASpending.gov", "url": "https://www.usaspending.gov/search", "accessed": "2026-12-02" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

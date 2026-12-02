@@ -1,0 +1,131 @@
+{
+  "$comment": "Money section. footprint: headline figures, each with its own source and year (they measure different things and are not additive). obligations: a dated USASpending snapshot of DoD contract obligations performed in Greene or Montgomery County, OH, drawn to scale; the page refreshes it live from api.usaspending.gov when it can and falls back to this snapshot. recipient_map links recipient names (upper-case prefix match) to organization ids in sites.json; org null means out of scope, with the reason in 'scope'.",
+  "footprint": [
+    {
+      "value": "$19.4B",
+      "label": "Total economic activity from military and federal spending in western Ohio (JobsOhio study, 2021)",
+      "sources": [
+        {
+          "title": "Ohio's military and federal spending generate $40 billion in economic impact",
+          "publisher": "JobsOhio via PR Newswire",
+          "url": "https://prnewswire.com/news-releases/ohios-military-and-federal-spending-generate-40-billion-in-economic-impact-and-represent-69-billion-in-total-economic-activity-301393466.html",
+          "published": "2021-10-05",
+          "accessed": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "value": "103,200",
+      "label": "Jobs supported in the same region, direct, indirect and induced (same study)",
+      "sources": [
+        {
+          "title": "Ohio's military and federal spending generate $40 billion in economic impact",
+          "publisher": "JobsOhio via PR Newswire",
+          "url": "https://prnewswire.com/news-releases/ohios-military-and-federal-spending-generate-40-billion-in-economic-impact-and-represent-69-billion-in-total-economic-activity-301393466.html",
+          "published": "2021-10-05",
+          "accessed": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "value": "38,000",
+      "label": "People working inside the fence at Wright-Patterson (2024)",
+      "sources": [
+        {
+          "title": "In just over 20 years, Wright-Patt's workforce doubled to a whopping 38,000",
+          "publisher": "WYSO",
+          "url": "https://www.wyso.org/news/2024-08-13/in-just-over-20-years-wright-patts-workforce-doubled-to-a-whopping-38-000",
+          "published": "2024-08-13",
+          "accessed": "2026-12-02"
+        }
+      ]
+    }
+  ],
+  "obligations": {
+    "as_of": "2026-12-02",
+    "start": "2023-10-01",
+    "end": "2026-12-01",
+    "total": 8075936932,
+    "by_agency": [
+      { "name": "Department of the Air Force", "amount": 6364632847 },
+      { "name": "Department of the Army", "amount": 707657406 },
+      { "name": "Defense Logistics Agency", "amount": 609065698 },
+      { "name": "Department of the Navy", "amount": 294642485 },
+      { "name": "Defense Health Agency", "amount": 58183422 },
+      { "name": "Missile Defense Agency", "amount": 22060872 },
+      { "name": "Defense Information Systems Agency", "amount": 13484713 },
+      { "name": "Washington Headquarters Services", "amount": 10503956 },
+      { "name": "Defense Commissary Agency", "amount": 8480371 },
+      { "name": "Defense Threat Reduction Agency", "amount": 4161459 },
+      { "name": "Defense Advanced Research Projects Agency", "amount": 884721 },
+      { "name": "U.S. Special Operations Command", "amount": 577362 },
+      { "name": "USTRANSCOM", "amount": 533424 },
+      { "name": "Immediate Office of the Secretary of Defense", "amount": 400000 },
+      { "name": "Defense Microelectronics Activity", "amount": 198642 },
+      { "name": "Defense Finance and Accounting Service", "amount": 85675 },
+      { "name": "Department of Defense Education Activity", "amount": 45900 },
+      { "name": "Defense Contract Management Agency", "amount": -19662020 }
+    ],
+    "top_recipients": [
+      { "name": "UNIVERSITY OF DAYTON", "amount": 591551610 },
+      { "name": "APPLIED RESEARCH SOLUTIONS", "amount": 355244759 },
+      { "name": "SIERRA NEVADA COMPANY", "amount": 295171641 },
+      { "name": "DRS ADVANCED ISR", "amount": 295122021 },
+      { "name": "INTEGRATED PROCUREMENT TECHNOLOGIES", "amount": 273969076 },
+      { "name": "BLUEHALO", "amount": 264030432 },
+      { "name": "HII MISSION TECHNOLOGIES", "amount": 221928374 },
+      { "name": "KBR WYLE SERVICES", "amount": 183294100 },
+      { "name": "RADIANCE TECHNOLOGIES", "amount": 154443515 },
+      { "name": "MESSER CONSTRUCTION", "amount": 152003049 },
+      { "name": "ARCTICOM", "amount": 145133734 },
+      { "name": "ALTAMIRA TECHNOLOGIES", "amount": 137978450 },
+      { "name": "COLSA", "amount": 133068543 },
+      { "name": "MODERN TECHNOLOGY SOLUTIONS", "amount": 117664704 },
+      { "name": "VERTEX MODERNIZATION AND SUSTAINMENT", "amount": 110104134 },
+      { "name": "ARCTOS TECHNOLOGY SOLUTIONS", "amount": 104094132 },
+      { "name": "CACI-ISS", "amount": 103643474 },
+      { "name": "BOOZ ALLEN HAMILTON", "amount": 100378682 },
+      { "name": "GE AVIATION SYSTEMS", "amount": 85183079 },
+      { "name": "FRONTIER TECHNOLOGY", "amount": 82147178 }
+    ],
+    "recipient_map": [
+      { "match": "UNIVERSITY OF DAYTON", "org": "udri" },
+      { "match": "APPLIED RESEARCH SOLUTIONS", "org": "ars" },
+      { "match": "SIERRA NEVADA", "org": "snc" },
+      { "match": "DRS ", "org": "drs" },
+      { "match": "INTEGRATED PROCUREMENT", "org": null, "scope": "parts repair and supply" },
+      { "match": "BLUEHALO", "org": "bluehalo" },
+      { "match": "HII MISSION", "org": "hii" },
+      { "match": "KBR WYLE", "org": "kbr" },
+      { "match": "RADIANCE", "org": "radiance" },
+      { "match": "MESSER", "org": null, "scope": "construction" },
+      { "match": "ARCTICOM", "org": "arcticom" },
+      { "match": "ALTAMIRA", "org": "alt" },
+      { "match": "COLSA", "org": "colsa" },
+      { "match": "MODERN TECHNOLOGY SOLUTIONS", "org": "mtsi" },
+      { "match": "VERTEX", "org": "vertex" },
+      { "match": "ARCTOS", "org": "arctos" },
+      { "match": "CACI", "org": "caci" },
+      { "match": "BOOZ ALLEN", "org": "booz" },
+      { "match": "GE AVIATION", "org": null, "scope": "equipment manufacture" },
+      { "match": "FRONTIER TECHNOLOGY", "org": "fti" },
+      { "match": "EPSILON", "org": "epsilon" },
+      { "match": "XANDAR", "org": "xandar" },
+      { "match": "DELOITTE", "org": "del" },
+      { "match": "LEIDOS", "org": "leidos" },
+      { "match": "WOOLPERT", "org": "wool" },
+      { "match": "AZIMUTH", "org": "core4ce" },
+      { "match": "RIVERSIDE RESEARCH", "org": "riv" },
+      { "match": "BUTT CONSTRUCTION", "org": null, "scope": "construction" }
+    ],
+    "sources": [
+      {
+        "title": "DoD contract obligations (A–D), place of performance Greene or Montgomery County, OH, by awarding agency and by recipient",
+        "publisher": "USASpending.gov",
+        "url": "https://www.usaspending.gov/search",
+        "accessed": "2026-12-02"
+      }
+    ]
+  },
+  "caveat": "Obligations are dollars committed on contract actions in the window, net of de-obligations (DCMA's net is negative: −$19.7M). Place of performance shows where work is recorded as done, not where a firm has offices. Classified actions do not appear, and DoD data reaches USASpending about 90 days late. Recipient totals are grouped by name across the top 100 recipient records, so a firm's smaller records below that cut are not included. An IDIQ ceiling is not money: only orders are."
+}
