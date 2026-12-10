@@ -2,6 +2,10 @@
 
 Dated record of changes to the atlas. Corrections to published content are in **bold**, with what was wrong, what replaced it, and the source. Each correction is also recorded in the Watchlist finding that caught it (`data/watchlist.json`).
 
+## 2026-12-10
+
+- The Money charts now say "LIVE · NOT GRADED" when the page has replaced the graded snapshot with a live USASpending pull, and a line beneath the total reconciles the two. Live data had shown under the snapshot's [D] grade. USASpending revised the snapshot window by −$221.6M between 2 and 10 Dec (Army −$134.6M); the affected cards are to be re-checked before regrading.
+
 ## 2026-12-02
 
 Every card, radar card, ledger row and headline figure now links its sources with the date each was opened and checked (`vq-figures` lists what that pass changed). Tracked in issues #2 to #7.
