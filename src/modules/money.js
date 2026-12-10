@@ -37,12 +37,15 @@ function bars(rows, { link = false } = {}) {
     .join('');
 }
 
-function render(data, label) {
+function render(data, label, { live = false } = {}) {
   const top = data.by_agency.filter((r) => r.amount > 0).slice(0, 6);
   const rest = data.by_agency.filter((r) => r.amount > 0).slice(6).reduce((s, r) => s + r.amount, 0);
   const agencyRows = rest > 0 ? [...top, { name: 'All other DoD components', amount: rest }] : top;
   document.getElementById('money-total').textContent = fmtUSD(data.total);
   document.getElementById('money-stamp').textContent = label;
+  // Grades belong to the dated snapshot only. A live pull is shown as returned and is not graded
+  // (METHODOLOGY.md, Live data), so its captions must not keep the snapshot's [D].
+  document.querySelectorAll('#money .money-grade').forEach((g) => (g.textContent = live ? '· LIVE · NOT GRADED' : '[D]'));
   document.getElementById('money-agency').innerHTML = bars(agencyRows);
   const recip = document.getElementById('money-recip');
   recip.innerHTML = bars(data.top_recipients.slice(0, 20), { link: true });
@@ -93,7 +96,16 @@ export function buildMoney() {
       const now = new Date();
       const p2 = (n) => String(n).padStart(2, '0');
       const stamp = now.getFullYear() + '-' + p2(now.getMonth() + 1) + '-' + p2(now.getDate()) + ' ' + p2(now.getHours()) + ':' + p2(now.getMinutes());
-      render(live, 'LIVE · USASPENDING, FETCHED ' + stamp + ' (YOUR TIME) · WINDOW ' + OB.start + ' TO TODAY');
+      render(live, 'LIVE · USASPENDING, FETCHED ' + stamp + ' (YOUR TIME) · WINDOW ' + OB.start + ' TO TODAY', { live: true });
+      // Say how the live figure relates to the graded one, so the two totals on the page never
+      // sit side by side unexplained. They differ for two reasons: the live window runs to today,
+      // and USASpending revises past awards after the snapshot was taken.
+      const rec = document.getElementById('money-reconcile');
+      rec.textContent =
+        'Graded snapshot [D]: ' + fmtUSD(OB.total) + ' for ' + OB.start + ' to ' + OB.end + ', queried ' + OB.as_of +
+        '. This live pull runs to today and is not graded; it differs by ' + (live.total >= OB.total ? '+' : '') + fmtUSD(live.total - OB.total) +
+        ', from awards added since and from USASpending revising past ones.';
+      rec.hidden = false;
     })
     .catch(() => {
       /* offline or API down: the dated snapshot stays, labelled as such */
