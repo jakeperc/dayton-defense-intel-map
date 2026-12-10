@@ -8,6 +8,8 @@ import { sourcesHTML } from '../lib/sources.js';
 
 const insp = document.getElementById('inspector');
 const state = { org: null, site: null };
+// When the visitor last swiped, wheeled or pressed a scrolling key outside the sheet (see initInspector).
+let scrollIntentAt = -Infinity;
 
 /** Current selection: { org, site } (either may be null). */
 export const selection = () => ({ ...state });
@@ -49,6 +51,8 @@ function shell(eyebrow, ref, title, bodyHTML, backSiteId) {
     });
 
   insp.classList.add('open');
+  // A scroll that follows this opening (a link jumping to #atlas) must not count as the visitor's own.
+  scrollIntentAt = -Infinity;
   if (isFull()) mapApi.syncURL();
 }
 
@@ -118,13 +122,27 @@ export function initInspector() {
     closeInspectorSheet();
   });
 
-  // Any page scroll dismisses the phone bottom sheet, so it can never trap the page.
+  // The visitor scrolling the page dismisses the phone bottom sheet, so it can never trap the page.
+  // Only scrolls the visitor caused count: a swipe or wheel outside the sheet, or a scrolling key,
+  // shortly before the page moved. A shared link's #atlas jump, the "on map" buttons and other
+  // programmatic scrolls used to close the card they had just opened. Panning the map moves no page,
+  // so it never closes the card either.
+  const SCROLL_KEYS = new Set(['PageDown', 'PageUp', 'ArrowDown', 'ArrowUp', ' ', 'Home', 'End']);
+  const markIntent = (e) => {
+    if (e.target instanceof Node && insp.contains(e.target)) return;
+    scrollIntentAt = performance.now();
+  };
+  window.addEventListener('touchmove', markIntent, { passive: true });
+  window.addEventListener('wheel', markIntent, { passive: true });
+  document.addEventListener('keydown', (e) => {
+    if (SCROLL_KEYS.has(e.key) && !(e.target instanceof Element && e.target.closest('input, textarea, select, [contenteditable]'))) markIntent(e);
+  });
   let lastY = window.scrollY || 0;
   window.addEventListener(
     'scroll',
     () => {
       const y = window.scrollY || 0;
-      if (!isFull() && Math.abs(y - lastY) > 4) closeInspectorSheet();
+      if (!isFull() && Math.abs(y - lastY) > 4 && performance.now() - scrollIntentAt < 800) closeInspectorSheet();
       lastY = y;
     },
     { passive: true },
