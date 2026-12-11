@@ -6,7 +6,7 @@ Scroll the story and the camera flies site by site down the corridor. Open the f
 
 **Live:** https://jakeperc.github.io/dayton-defense-intel-map/
 
-> Every number and sentence on the page is rendered from the JSON in [`data/`](data/). Each organization carries an evidence grade: **[D]** documented in a primary source, **[I]** analytic inference, **[V]** reported but not yet independently confirmed. Claims that still need checking sit in the Watchlist, with the exact query that would settle them.
+> The organizations, sites, sources, grades, contracts and money on the page are rendered from the JSON in [`data/`](data/). The story text and a few headline figures are typed into `index.html` and kept in step by hand ([UPDATING.md](UPDATING.md) lists them). Each organization carries an evidence grade: **[D]** documented in a primary source, **[I]** analytic inference, **[V]** reported but not yet independently confirmed. Claims that still need checking sit in the Watchlist, with the exact query that would settle them.
 
 ## What you get
 

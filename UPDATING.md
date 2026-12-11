@@ -82,10 +82,10 @@ The story text lives in `index.html` (the `.beat` blocks). The camera position f
 
 ## Prose that is typed, not computed
 
-Counts that come straight from the data are filled in automatically (`data-count="…"` in `index.html`: total organizations, cities, corrections, and the Beavercreek ring's firm count). Their typed fallbacks are checked by the validator. Everything else in the story and section intros is ordinary text and has to be updated by hand when the facts move. Search `index.html` for these when refreshing:
+Counts that come straight from the data are filled in automatically (`data-count="…"` in `index.html`: total organizations, cities, corrections, and the Beavercreek ring's firm count). The validator checks the typed fallbacks for organizations and corrections only. The city count and the site counts (such as the Beavercreek ring's) are not checked, so update those by hand. Everything else in the story and section intros is ordinary text and has to be updated by hand when the facts move. Search `index.html` for these when refreshing:
 
 - headline figures: `$8.08B`, `38,000`, `$4.8B`, `$562M`, `$866M`, `$20K`, `$850M`;
-- dates: "Compiled Jul 2026; data refreshed Dec 2026" (Method), "Content as of Dec 2026" (footer), "STATUS AS OF" (radar) and the Method card's changelog list (the validator checks the first three);
+- dates: "Compiled Jul 2026; data refreshed Dec 2026" (Method), "Content as of Dec 2026" (footer), "STATUS AS OF" (radar) and the Method card's changelog list (the validator checks the first three, but only when the month is written as three letters, as in "Dec 2026");
 - the Method card's **Scope** and **Known gaps** lists;
 - the footer's **Key sources** list.
 
