@@ -3,8 +3,8 @@
 #story{position:relative;z-index:3}
 .beat{min-height:132vh;display:flex;align-items:center;justify-content:flex-start;padding:0 6vw}
 .beat:first-child{min-height:100vh;align-items:flex-end;padding-bottom:13vh}
-.beat-card{max-width:520px;background:rgba(7,11,22,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:6px;padding:22px 24px;
+.beat-card{max-width:520px;background:color-mix(in srgb,var(--brass) 8%,rgba(7,11,22,.8));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border:1px solid var(--line);border-radius:6px;padding:22px 24px;
   opacity:0;transform:translateY(26px);transition:opacity .5s ease,transform .5s ease}
 .beat-card.vis{opacity:1;transform:none}
 .beat-card .ct{font-family:var(--mono);font-size:9.5px;letter-spacing:.22em;color:var(--ink-low);display:flex;justify-content:space-between;margin-bottom:10px}

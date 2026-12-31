@@ -39,11 +39,12 @@ svg text{user-select:none}
 @media(max-width:760px){.fstep::after{content:"↓";right:auto;left:50%;top:auto;bottom:-10px;transform:translateX(-50%)}}
 
 /* contracts */
-.radar-card{background:color-mix(in srgb,var(--panel) 90%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-left-width:3px;border-radius:6px;margin-bottom:12px;padding:14px 16px}
-.radar-card.compete{border-left-color:var(--signal)}
-.radar-card.active{border-left-color:var(--teal)}
-.radar-card.recurring{border-left-color:var(--brass)}
-.radar-card.track{border-left-color:var(--ink-low)}
+/* status colour fills the card (--tone); no coloured edge */
+.radar-card{background:color-mix(in srgb,var(--tone) 10%,color-mix(in srgb,var(--panel) 90%,transparent));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:6px;margin-bottom:12px;padding:14px 16px}
+.radar-card.compete{--tone:var(--signal)}
+.radar-card.active{--tone:var(--teal)}
+.radar-card.recurring{--tone:var(--brass)}
+.radar-card.track{--tone:var(--ink-low)}
 .rc-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
 .rc-top h3{font-family:var(--disp);font-size:18px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
 .rc-sub{font-family:var(--mono);font-size:9.5px;color:var(--ink-low);letter-spacing:.08em;margin-top:3px}
@@ -83,10 +84,10 @@ svg text{user-select:none}
 .vqs{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.12em;padding:3px 10px;border-radius:12px;border:1px solid currentColor}
 .vqs.ok{color:var(--green)}.vqs.part{color:var(--brass)}.vqs.open{color:var(--ink-low)}
 .vqs-note{font-size:12.2px;color:var(--ink-mid);flex:1;min-width:220px}
-.vq-item{background:color-mix(in srgb,var(--panel) 90%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:6px;margin-bottom:10px;padding:14px 16px;border-left-width:3px}
-.vq-item.verified{border-left-color:var(--green)}
-.vq-item.partial{border-left-color:var(--brass)}
-.vq-item.open{border-left-color:var(--ink-low)}
+.vq-item{background:color-mix(in srgb,var(--tone) 10%,color-mix(in srgb,var(--panel) 90%,transparent));backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:6px;margin-bottom:10px;padding:14px 16px}
+.vq-item.verified{--tone:var(--green)}
+.vq-item.partial{--tone:var(--brass)}
+.vq-item.open{--tone:var(--ink-low)}
 .vq-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
 .vq-top h3{font-family:var(--disp);font-size:16.5px;font-weight:600;letter-spacing:.03em;text-transform:uppercase}
 .vq-tag{font-family:var(--mono);font-size:9.5px;color:var(--ink-low);letter-spacing:.08em;margin-top:3px}
@@ -118,12 +119,11 @@ footer b{color:var(--ink-mid);font-weight:500}
 kbd{font-family:var(--mono);border:1px solid var(--line);border-radius:3px;padding:0 5px;font-size:10px;color:var(--ink-mid)}
 
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 14px}
-.stat{background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);border:1px solid var(--line);border-radius:6px;padding:12px 14px;position:relative;overflow:hidden}
-.stat::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--brass)}
+.stat{--tone:var(--brass);background:color-mix(in srgb,var(--tone) 10%,color-mix(in srgb,var(--panel) 88%,transparent));backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);border:1px solid var(--line);border-radius:6px;padding:12px 14px;position:relative;overflow:hidden}
 .stat .v{font-family:var(--disp);font-size:27px;font-weight:700;letter-spacing:.02em;line-height:1}
 .stat .l{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-low);margin-top:5px}
-.stat.sig::after{background:var(--signal)}
-.stat.teal::after{background:var(--teal)}
+.stat.sig{--tone:var(--signal)}
+.stat.teal{--tone:var(--teal)}
 
 /* linked, dated sources (src/lib/sources.js) */
 .src-item{display:block;margin:2px 0}
